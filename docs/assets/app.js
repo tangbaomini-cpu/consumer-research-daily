@@ -168,6 +168,14 @@
             const cls = pctClass(s.pct);
             const alphaCls = pctClass(s.alpha_pct);
             const alphaSign = s.alpha_pct > 0 ? "+" : "";
+            const breadthHtml =
+              s.up_count !== null && s.up_count !== undefined
+                ? `<span>${s.up_count}涨/${s.down_count ?? 0}跌</span>`
+                : `<span>点位 ${Number(s.index_value || 0).toFixed(2)}</span>`;
+            const leadHtml =
+              s.source === "腾讯行业指数"
+                ? `口径：${escapeHtml(s.lead_stock || "中证/ETF指数")} (${escapeHtml(s.code || "")})`
+                : `领涨：${escapeHtml(s.lead_stock || "—")} ${s.lead_stock ? fmtPct(s.lead_stock_pct) : ""}`;
             return `
               <div class="sector-card ${cls}">
                 <div class="sector-head">
@@ -176,9 +184,9 @@
                 </div>
                 <div class="sector-meta">
                   <span>Alpha <strong class="pct-${alphaCls}">${alphaSign}${Number(s.alpha_pct || 0).toFixed(2)}pct</strong></span>
-                  <span>${s.up_count ?? 0}涨/${s.down_count ?? 0}跌</span>
+                  ${breadthHtml}
                 </div>
-                <div class="sector-lead">领涨：${escapeHtml(s.lead_stock || "—")} ${s.lead_stock ? fmtPct(s.lead_stock_pct) : ""}</div>
+                <div class="sector-lead">${leadHtml}</div>
               </div>
             `;
           })
