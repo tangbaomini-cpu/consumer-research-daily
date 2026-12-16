@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 20:19:28 CST",
+  "updated_at": "2026-12-16 20:23:32 CST",
   "latest_date": "2026-12-16",
   "total_issues": 1,
-  "total_cost_cny": 0.0096,
-  "avg_daily_cost_cny": 0.0096,
+  "total_cost_cny": 0.0144,
+  "avg_daily_cost_cny": 0.0144,
   "reports": [
     {
       "date": "2026-12-16",
@@ -12,11 +12,11 @@
       "issue_code": "CR-2026W51-1216",
       "is_weekend_rollup": false,
       "period_tag": "周三晨报 · 过去24小时",
-      "headline": "消费板块整体承压，电子零部件逆势领涨，一级市场投融资静默",
-      "deal_count": 0,
-      "news_count": 5,
-      "cost_cny": 0.0096,
-      "total_tokens": 2628,
+      "headline": "消费板块普跌，一级市场聚焦宠物与新型消费IPO",
+      "deal_count": 3,
+      "news_count": 18,
+      "cost_cny": 0.0144,
+      "total_tokens": 3727,
       "model": "deepseek-chat",
       "file": "data/2026-12-16.json"
     }

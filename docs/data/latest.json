@@ -8,38 +8,39 @@
     "lookback_days": 1,
     "period_tag": "周三晨报 · 过去24小时",
     "window_label": "12月15日 09:00 — 12月16日 09:00",
-    "generated_at": "2026-12-16 20:19:28 CST"
+    "generated_at": "2026-12-16 20:23:32 CST"
   },
   "analysis": {
     "mode": "llm",
     "mode_label": "AI 机构研报引擎（deepseek-chat）",
     "cost": {
       "model": "deepseek-chat",
-      "prompt_tokens": 1896,
-      "cache_hit_tokens": 0,
-      "completion_tokens": 732,
-      "total_tokens": 2628,
-      "cost_cny": 0.0096,
+      "prompt_tokens": 2462,
+      "cache_hit_tokens": 384,
+      "completion_tokens": 1265,
+      "total_tokens": 3727,
+      "cost_cny": 0.0144,
       "currency": "CNY",
       "pricing_note": "DeepSeek-V3 口径（输入¥2/M，缓存¥0.2/M，输出¥8/M）"
     },
-    "executive_headline": "消费板块整体承压，电子零部件逆势领涨，一级市场投融资静默",
+    "executive_headline": "消费板块普跌，一级市场聚焦宠物与新型消费IPO",
     "executive_bullets": [
-      "12月16日A股消费板块普遍回调，创业板指涨1.29%但消费龙头多数下跌，仅消费电子零部件及组装板块涨1.01%且超额收益0.69pct，显示资金向电子产业链迁移。",
-      "港股消费龙头表现疲弱，恒生指数跌0.77%，名创优品跌5.28%领跌，海底捞、美团-W跌幅超2%，仅泡泡玛特微跌0.52%相对抗跌。",
-      "YTD估值分化显著：美的集团、伊利股份分别涨25.26%、24.85%领跑，而中国中免、名创优品、东鹏饮料跌超39%，反映市场对必选消费与可选消费的偏好差异。",
-      "一级市场投融资事件静默，IPO/并购无新增，餐饮茶饮行业新闻频出但多为公司治理与运营调整，短期缺乏催化剂。"
+      "12月15日消费龙头普遍回调，名创优品跌5.28%领跌，海底捞、美团跌超2%，仅创业板指涨1.29%但消费权重疲软。",
+      "一级市场宠物赛道活跃，乖宝宠物单日融资买入1860.57万元，融资融券余额达2亿元，显示资金关注度提升。",
+      "深交所明确精准支持新型消费、现代服务业优质企业IPO，政策导向强化一级市场退出预期。",
+      "名创优品“分层社保”事件发酵，加盟模式用工合规风险引发市场对连锁零售估值折价担忧。"
     ],
-    "primary_headline": "一级市场消费投融资遇冷，单日无新增交易，赛道偏好暂不明朗",
+    "primary_headline": "一级市场投融资清淡，宠物新消费与新型消费IPO获政策倾斜",
     "primary_notes": [
-      "本期一级市场消费投融资事件为零，IPO/并购亦无新增，反映年末机构出手谨慎，市场等待明年政策与消费复苏信号。",
-      "退出端无新进展，但港股消费新股名创优品近期因社保问题致歉，可能影响后续消费企业IPO估值与合规审查。"
+      "宠物赛道交易活跃，乖宝宠物融资买入额1860.57万元，融资余额2亿元，反映二级市场资金对宠物新消费的持续布局。",
+      "深交所表态精准支持新型消费、现代服务业IPO，叠加东鹏饮料获“A+H投资潜力标杆”，消费企业上市通道预期改善。",
+      "消费金融不良贷款密集挂牌，10天出清超116亿元，单日挂牌37.19亿元，行业风险出清加速。"
     ],
     "secondary_insights": [
-      "板块轮动与超额收益归因：消费电子零部件及组装板块涨1.01%，超额收益0.69pct，受科技股反弹及光模块大单催化，资金从传统消费流向电子产业链。",
-      "A/港股龙头表现分化：A股必选消费龙头伊利、茅台YTD正收益，但当日普遍回调；港股可选消费龙头名创优品、海底捞、美团YTD跌幅超29%，当日继续下挫，反映港股流动性及情绪压力。",
-      "YTD估值与趋势特征：家电龙头美的集团YTD涨25.26%彰显韧性，但免税、新零售、软饮料龙头YTD跌超39%，估值修复需待消费信心回升。",
-      "资金面或催化观察：美国零售销售数据及美光财报临近，科技股反弹带动A股电子板块，但消费板块缺乏短期催化，需关注年末促销及春节备货数据。"
+      "板块轮动：科技股带动创业板指涨1.29%，消费板块遭抛压，全市场超3900股下跌，资金向成长切换。",
+      "A/港股龙头分化：A股伊利YTD+24.85%、美的+25.26%领涨，港股名创优品YTD-46.81%、海底捞-29.33%大幅跑输。",
+      "YTD估值特征：上证-8.74%、创业板-26.35%，消费龙头中贵州茅台YTD+12.22%体现防御性，东鹏饮料-39.92%反映高估值消化。",
+      "资金面：乖宝宠物融资余额2亿元，但整体消费板块缺乏催化，名创优品ESG风险压制情绪。"
     ]
   },
   "secondary": {
@@ -154,60 +155,7 @@
         ]
       }
     ],
-    "sectors": [
-      {
-        "code": "BK1338",
-        "name": "消费电子零部件及组装",
-        "index_value": 10867.03,
-        "pct": 1.01,
-        "change": 108.81,
-        "alpha_pct": 0.69,
-        "turnover_bn": 358.84,
-        "up_count": 58,
-        "down_count": 26,
-        "lead_stock": "豪声电子",
-        "lead_stock_pct": 16.47
-      },
-      {
-        "code": "BK1037",
-        "name": "消费电子",
-        "index_value": 1710.82,
-        "pct": 0.98,
-        "change": 16.64,
-        "alpha_pct": 0.66,
-        "turnover_bn": 390.3,
-        "up_count": 64,
-        "down_count": 31,
-        "lead_stock": "国光电器",
-        "lead_stock_pct": 9.98
-      },
-      {
-        "code": "BK1337",
-        "name": "品牌消费电子",
-        "index_value": 2674.52,
-        "pct": 0.75,
-        "change": 19.97,
-        "alpha_pct": 0.43,
-        "turnover_bn": 31.46,
-        "up_count": 6,
-        "down_count": 5,
-        "lead_stock": "国光电器",
-        "lead_stock_pct": 9.98
-      },
-      {
-        "code": "BK1201",
-        "name": "电子",
-        "index_value": 10524.09,
-        "pct": 0.55,
-        "change": 57.82,
-        "alpha_pct": 0.23,
-        "turnover_bn": 3512.46,
-        "up_count": 305,
-        "down_count": 207,
-        "lead_stock": "国光电器",
-        "lead_stock_pct": 9.98
-      }
-    ],
+    "sectors": [],
     "leaders": [
       {
         "code": "hk09992",
@@ -781,13 +729,97 @@
     ]
   },
   "primary": {
-    "headline": "一级市场消费投融资遇冷，单日无新增交易，赛道偏好暂不明朗",
+    "headline": "一级市场投融资清淡，宠物新消费与新型消费IPO获政策倾斜",
     "notes": [
-      "本期一级市场消费投融资事件为零，IPO/并购亦无新增，反映年末机构出手谨慎，市场等待明年政策与消费复苏信号。",
-      "退出端无新进展，但港股消费新股名创优品近期因社保问题致歉，可能影响后续消费企业IPO估值与合规审查。"
+      "宠物赛道交易活跃，乖宝宠物融资买入额1860.57万元，融资余额2亿元，反映二级市场资金对宠物新消费的持续布局。",
+      "深交所表态精准支持新型消费、现代服务业IPO，叠加东鹏饮料获“A+H投资潜力标杆”，消费企业上市通道预期改善。",
+      "消费金融不良贷款密集挂牌，10天出清超116亿元，单日挂牌37.19亿元，行业风险出清加速。"
     ],
-    "deals": [],
-    "ipo_ma_events": []
+    "deals": [
+      {
+        "case_id": "CASE 01",
+        "company": "Smile+",
+        "title": "LOGIC被日本烟草收购十余年后，联合创始人Howard Panes经营非尼古丁袋品牌Smile+，瞄准万家零售门店、海外分销及风险投资",
+        "sector": "餐饮茶饮",
+        "round": "收购",
+        "amount": "金额未透露",
+        "investors": "未披露",
+        "summary": "",
+        "highlights": [
+          "非尼古丁袋品牌瞄准万家零售门店，定位替代性烟草消费，契合健康化趋势。",
+          "联合创始人Howard Panes曾创立LOGIC并被日本烟草收购，具备行业资源与退出经验。",
+          "海外分销及风险投资布局，反映新型烟草赛道资本关注度回升。"
+        ],
+        "source": "cn.2firsts.com",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45bVlRMFppR1pSeHRfSXBGUDBUNXNlRGdlQXZnRml0T3VpTllBa2lVUTlsclJVRng0Y3I3WFQzdzBCZnNua3JLRW05ZWgzN0ZYUWRWa3VPbGVQdzBDTHVaWHRNVQ?oc=5",
+        "published_at": "2026-12-16 15:09",
+        "published_date": "2026-12-16"
+      },
+      {
+        "case_id": "CASE 02",
+        "company": "乖宝宠物",
+        "title": "乖宝宠物：12月15日融资买入1860.57万元，融资融券余额2亿元",
+        "sector": "潮玩IP / 宠物新消费",
+        "round": "未披露",
+        "amount": "1860.57万元",
+        "investors": "未披露",
+        "summary": "",
+        "highlights": [
+          "融资买入额1860.57万元，融资融券余额2亿元，显示二级市场资金对宠物食品龙头关注。",
+          "宠物新消费赛道高景气，乖宝宠物作为国产宠物食品代表，受益于行业渗透率提升。",
+          "融资余额规模反映杠杆资金参与度，需关注后续股价波动风险。"
+        ],
+        "source": "Sohu",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc01OS2ZsQjFqNndEMW81YUpZOWRiWjA5R1lfbVZtcm90d21hR2tWT1BNTHZ2WVBiLUZyc3RGNkkwek9obFNINmFWbk5ka19GdzQwMHFoWGFxYVB0a1JveTk4LXVPV1lUQThsbklTM2VVNHh6dlVVZHBGYWM4anA2TzFwSGUtV3d0?oc=5",
+        "published_at": "2026-12-16 12:24",
+        "published_date": "2026-12-16"
+      },
+      {
+        "case_id": "CASE 03",
+        "company": "敏芯股份",
+        "title": "多空辩论更新：敏芯股份调研重申转型叙事，消费电子需求与并购盈利改善分歧未解",
+        "sector": "消费电子 / 智能硬件",
+        "round": "未披露",
+        "amount": "金额未透露",
+        "investors": "未披露",
+        "summary": "",
+        "highlights": [
+          "调研重申转型叙事，消费电子需求与并购盈利改善分歧未解，市场预期分化。",
+          "MEMS传感器龙头，转型方向涉及智能硬件，但消费电子需求疲软压制估值。",
+          "并购整合效果待验证，短期缺乏催化，机构多空辩论反映不确定性。"
+        ],
+        "source": "证券之星",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VNVFVcGxwMkswR1NPNjcxZVFEMFJrT3NfMmJ6dFRxR3ZDTkpVbmhKU19xczF6UnBzLU1JRFFjRmdMYlRzOTJ4M2hOY2J0STVyOVBfRG1sLWp1dXRhYThnaVNn?oc=5",
+        "published_at": "2026-12-16 01:41",
+        "published_date": "2026-12-16"
+      }
+    ],
+    "ipo_ma_events": [
+      {
+        "title": "10天欲出清超116亿元，消费金融公司密集挂牌不良贷款，有机构单日挂牌37.19亿元",
+        "sector": "综合消费",
+        "summary": "",
+        "source": "www.mrjjxw.com",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16MlJmSEFqejZIcWljcG5OeUI5QXlNVGNUQVdJR1dQb2RlSkFaN20yX08zNU05cDlCTGdqTnVIWWpuQzRQY0Q2Y01lRUZGNWpJcGZycHFDN1ZYMy1fVkQyU0d1bUxXUQ?oc=5",
+        "published_at": "2026-12-16 17:55"
+      },
+      {
+        "title": "稳健经营+多维破局，东鹏饮料荣膺“A+H上市公司投资潜力标杆”",
+        "sector": "食品饮料",
+        "summary": "",
+        "source": "济南新闻",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RRXFnN3VFMkNONUt2TURtdEdsSmxoS3RtaFIwbWRNbWljcXNUZnhXdm1nRW1jMm9sUTE0VFV2c1hlZVJaTy1mTVFwXzVtZUJ5T3U2Ul93UU5RUXVKLWw4LWMtR0tsUQ?oc=5",
+        "published_at": "2026-12-16 16:12"
+      },
+      {
+        "title": "特意点名！深交所：精准支持新型消费、现代服务业优质企业IPO｜快讯",
+        "sector": "综合消费",
+        "summary": "",
+        "source": "Sohu",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVFwNUI4d2MtNUFyaGc3elBNYVFGb0lQMm5HVWpzSmlrX3o5OE9ZSzhwdmlZOGNmUGZuQWRjUldUTG1zd0VmVFM0ZFhXQ3FFdktldzcwLVlTU19paVc3d2FUTnh4cnBscnI0Z0RibDVLS2RyMlBtcnNUdTlERDFnbmFZb1lwYzM2?oc=5",
+        "published_at": "2026-12-16 12:39"
+      }
+    ]
   },
   "industry_news": [
     {
@@ -795,50 +827,180 @@
       "title": "科技股带动美国股指期货反弹 投资者关注零售销售数据及美光财报",
       "sector": "商贸零售 / 电商渠道",
       "summary": "科技股带动美国股指期货上涨，美股再度尝试反弹，此前两个交易日均在早盘强劲上涨后转跌。 纽约时间6：47，标普500指数期货上涨0.6%，纳斯达克100指数期货上涨1.1%...",
-      "takeaway": "美股科技反弹关注零售数据，对A股消费情绪传导有限，短期难改板块弱势。",
+      "takeaway": "美股期货反弹关注零售数据，对A股消费情绪传导有限，需观察美光财报对科技消费链指引。",
       "source": "环球市场播报",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeivwh6832804.shtml",
       "published_at": "2026-12-16 20:16"
     },
     {
-      "id": "NEWS-02",
+      "id": "NEWS-03",
+      "title": "名创优品就“分层社保”问题道歉丨消费最热点",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "名创优品分层社保道歉，加盟模式用工合规风险暴露，或引发连锁零售估值折价。",
+      "source": "新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yZnhPczA1STQ5eC1zMGdaNUNSazduUXhNRktYTlBPVzM1aHZEY1pLWjF4alBiU3V2SzdVRlVlSzZTSWQ1SHMwMG52cDlkWHYySTVxbGZSY1gtWW1YS3Bub2M0LTE?oc=5",
+      "published_at": "2026-12-16 20:01"
+    },
+    {
+      "id": "NEWS-04",
+      "title": "被曝员工社保与自费凑单争议 名创优品作出回应 港美股资讯",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "员工社保与自费凑单争议发酵，名创优品ESG风险上升，短期股价承压。",
+      "source": "华盛通",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15NlFHRnhFOHNfNWlsWDBQLUtZRzFYSnRMY0VZMENpY0FpWkpZcGl0N0NKd0k1Z2k4UDFNYWhELW82MGFMa2pKZS0xV3lzSFlsamlOUGE5bzMxUlBNZGhNM09B?oc=5",
+      "published_at": "2026-12-16 19:58"
+    },
+    {
+      "id": "NEWS-05",
       "title": "一纸大单引爆，光回来了？159363标的指数摸高逾4%，中际旭创拿下A股“双冠王”！港股CXO异军突起",
       "sector": "综合消费",
       "summary": "12月16日，A股三大指数走势分化，沪指收跌0.15%，“易中天”等权重龙头上冲带领创业板指涨超1%，消费、地产等近期强势方向抛压较大，全市场超3900股下跌。",
-      "takeaway": "光模块大单催化电子板块，消费板块抛压明显，资金跷跷板效应显著。",
+      "takeaway": "科技股带动创业板涨超1%，消费地产抛压大，资金轮动至成长板块。",
       "source": "新浪基金",
       "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-16/doc-inkeirqq1291038.shtml",
       "published_at": "2026-12-16 19:52"
     },
     {
-      "id": "NEWS-03",
+      "id": "NEWS-06",
+      "title": "马上评｜名创优品“分层社保”：降本不能踩法律红线",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "分层社保踩法律红线，降本不能牺牲合规，加盟制零售需重构用工成本模型。",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5McThZRG1neXlFb1VycDlMVWpNM1FvemE4UUV3V1k4NGlka29IeGY2U2xFcW1FSlFkQ3FBMDNCQ0dvSEtYMml0Ujl5Z3BWTFBFekdMckxKaWFkV0tLUXlmdA?oc=5",
+      "published_at": "2026-12-16 19:50"
+    },
+    {
+      "id": "NEWS-07",
+      "title": "集福、停车、当导游：AI眼镜正在打开AI的“生活副本”",
+      "sector": "消费电子 / 智能硬件",
+      "summary": "",
+      "takeaway": "AI眼镜打开生活场景，消费电子创新方向，但商业化落地仍需观察。",
+      "source": "rceo.cn",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9wSEd1dU1LeDJMN25YdFZmX0g0bzZJQTBHME12UFY3UkNKOHNjdmZBUWx1dmk0YVZuaFU0RVc1cw?oc=5",
+      "published_at": "2026-12-16 19:44"
+    },
+    {
+      "id": "NEWS-08",
       "title": "六连板后跌停，老字号餐饮龙头“生意经”如何念？",
       "sector": "餐饮茶饮",
       "summary": "12月16日，西安饮食跌停收盘，报8.97元/股，此前公司股价连续六个交易日涨停。然而，坐拥西安饭庄、老孙家等众多老字号品牌的西安饮食，仍面临盈利难题。",
-      "takeaway": "西安饮食六连板后跌停，老字号盈利难题未解，餐饮板块投机情绪降温。",
+      "takeaway": "西安饮食六连板后跌停，老字号盈利难题未解，主题炒作退潮风险显现。",
       "source": "一财网",
       "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkeirqq1260776.shtml",
       "published_at": "2026-12-16 19:03"
     },
     {
-      "id": "NEWS-04",
+      "id": "NEWS-09",
+      "title": "界面快评｜名创优品内卷不该卷掉员工的社保",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "内卷不应卷掉员工社保，名创优品事件警示加盟商管理漏洞，品牌声誉受损。",
+      "source": "Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0c2NUbGl0TmdpbkgyQjhiMjNieFByRXZDV21pYWZ0ZXgyQzNMYXpEeXFuN0JpbUlqZ3g1SjRIRS1FVTNTaVUzSDJ6V3FjSm91cWVYMmVaaVE?oc=5",
+      "published_at": "2026-12-16 18:57"
+    },
+    {
+      "id": "NEWS-10",
+      "title": "生育率下滑 多家新加坡老牌母婴零售品牌今年纷关店？",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "新加坡母婴零售关店，生育率下滑冲击线下业态，国内母婴渠道同样承压。",
+      "source": "联合早报",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13MWxWSnRQZG44UWotWVNkaEswcUtjbDRoM0NZRmhyaFNTOGlOcnJTTFFpcG92VnZJQnE2ZlgyN2pQcEpkR0FSVnFDemg1QW1QZUxYYVdmQVY2dFlMMUxjMlJkWnF5anZyakh4X0dudGVlRm5m?oc=5",
+      "published_at": "2026-12-16 18:44"
+    },
+    {
+      "id": "NEWS-11",
+      "title": "名创优品就部分门店“分层社保”致歉：涉及人员由加盟商聘用，正开展专项排查；此前离职店长曝“五险一金”仅覆盖店长及部分高级员工",
+      "sector": "餐饮茶饮",
+      "summary": "",
+      "takeaway": "名创优品致歉并排查加盟商社保，短期整改成本上升，长期加盟体系规范化势在必行。",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYk9HVmVWRTk5cDJJVUlyQXAycWEyd2t2bGhQcHJheHR5cFlXSU1SbHpBYno1UDJiWUw5T2FXTlJzVm5oLXV4RExmYzhUenNUVTFrVENTT2xxbHBRVThHb2g0bEtvYVJwMzhTRWJjdDZzWFI3Y2ZzVkU0YU0xZzZPbVFRRHlfS3ZoNk9OTA?oc=5",
+      "published_at": "2026-12-16 18:40"
+    },
+    {
+      "id": "NEWS-12",
       "title": "海底捞创始人张勇有新职，基本年薪1000万元",
       "sector": "餐饮茶饮",
       "summary": "红星资本局12月16日消息，海底捞创始人张勇已任核心火锅底料供应商颐海国际执行董事。12月15日，颐海国际（01579.HK）公告称，张勇由非执行董事调任为执行董事...",
-      "takeaway": "张勇任颐海国际执行董事，强化火锅产业链协同，但海底捞自身仍面临增长压力。",
+      "takeaway": "张勇任颐海国际执行董事，年薪1000万元，海底捞系整合供应链，强化底料协同。",
       "source": "新浪财经",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqs4571245.shtml",
       "published_at": "2026-12-16 18:40"
     },
     {
-      "id": "NEWS-05",
-      "title": "名创优品就部分门店“分层社保”致歉：涉及人员由加盟商聘用，正开展专项排查",
+      "id": "NEWS-13",
+      "title": "名创优品回应“分层社保”：涉及人员为加盟商聘用，正专项排查",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "名创优品回应分层社保，加盟商聘用人员专项排查，合规风险或影响扩张节奏。",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MN1pCLS14ck1kTkREc1JhcC02ekwwVl9kam5PeHJSRklKbTJjUWQ5VThsQ2I5TlFVM0ptb0dEVVdjN29xeEQwTktBWkQ0MlJBMUJxVEJVaFhpU3YybVY3YQ?oc=5",
+      "published_at": "2026-12-16 18:31"
+    },
+    {
+      "id": "NEWS-14",
+      "title": "湖南航空这趟航班快乐藏不住",
+      "sector": "酒旅出行 / 消费服务",
+      "summary": "",
+      "takeaway": "所属赛道：酒旅出行 / 消费服务 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "中国民航网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dkxkVzU4NlV5Q0JnTldqYU9hdjFkcE56NVBZSUhnVGg4dDJpcV9uNi1ScXd0Vm45YmkyejdCWnJ6d3lIcVVybmFBSkFTYnhoSk5qa0dLQzByN2lmUmhlYnowaWlEQWNaSjhjRw?oc=5",
+      "published_at": "2026-12-16 18:31"
+    },
+    {
+      "id": "NEWS-15",
+      "title": "6万家门店之后，蜜雪冰城5亿元押注AI",
       "sector": "餐饮茶饮",
-      "summary": "名创优品就部分门店“分层社保”致歉：涉及人员由加盟商聘用，正开展专项排查；此前离职店长曝“五险一金”仅覆盖店长及部分高级员工",
-      "takeaway": "名创优品社保风波致歉，加盟模式用工合规风险暴露，或影响品牌声誉与估值。",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkeirqs4570790.shtml",
-      "published_at": "2026-12-16 18:40"
+      "summary": "",
+      "takeaway": "所属赛道：餐饮茶饮 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "投资界",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12NWJZMEQ2X3ZzY3Mya3A5MXgyS1F4OWFJSUkzMnM4UmdoNWlHSVJVeG5iMHU2U1FPN0w0VkRNWFpNWFNQWDNmTG9CT2VEUVpQeWhub29n?oc=5",
+      "published_at": "2026-12-16 18:09"
+    },
+    {
+      "id": "NEWS-17",
+      "title": "名创优品就加盟门店社保缴纳问题致歉：正对加盟商用工合规情况开展专项排查",
+      "sector": "餐饮茶饮",
+      "summary": "",
+      "takeaway": "所属赛道：餐饮茶饮 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWZlphMk14WWYzV0Y2ZVBvdXlXWThnQTJJVjBobU12NkVTZGg4dVVvRGJFV3VVbjNmd216OGRkTEFETzhqTi04c3VEY3B4b2g4VVJoVEZUZ25HTHJaUWhGdw?oc=5",
+      "published_at": "2026-12-16 18:06"
+    },
+    {
+      "id": "NEWS-18",
+      "title": "名创优品致歉！回应员工“分层社保”等问题",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "所属赛道：商贸零售 / 电商渠道 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OUnYyY2h1RG5lSTE3aGZmT0JZbU93NTQ2ZmdqcTk2elMyTW95VlBwaUQyUHdZREkwZ3VzYTdCS0JmbEZtR1VuakhCbXJZYXpCaEI0YzVXUQ?oc=5",
+      "published_at": "2026-12-16 18:05"
+    },
+    {
+      "id": "NEWS-20",
+      "title": "油车真卖不动 零售份额已不足三成！国内新能源乘用车渗透率达73.4%",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "所属赛道：商贸零售 / 电商渠道 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUR3FoeEU3Ylk1WTFjMTlsMmY2NGYxT3JBcEFhd3hoakhHVXFPV1Bhem1KV215aW5nZERxeEpBcWg2UEQwQnEwYVIwdXFDVk12eXE1LTFSNl8?oc=5",
+      "published_at": "2026-12-16 17:43"
+    },
+    {
+      "id": "NEWS-21",
+      "title": "名创优品就加盟门店员工权益问题致歉，正开展用工合规专项排查",
+      "sector": "餐饮茶饮",
+      "summary": "",
+      "takeaway": "所属赛道：餐饮茶饮 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNlhtTFBlUlc4aDNtVTdwSGNNZ3U1dXk4NlNmYUdXLXFkSHpMVl9Jdi1qeGtpSmpScHFGend1b2VjXy1FN2J5NUZhaHg2VEs2X0huYlR2bDU3T0RvZFMwQ3hNT0FhT29jOFRNNHpoMmZOR1haUTg3Z2U3RTJod0pFWXJTOUFhb1NidW5DSw?oc=5",
+      "published_at": "2026-12-16 17:39"
     }
   ]
 }
