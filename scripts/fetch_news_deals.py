@@ -67,7 +67,7 @@ def _normalize_title(title: str) -> str:
 
 
 def _split_title_source(raw_title: str, default_source: str = "财经媒体") -> tuple[str, str]:
-    parts = re.rsplit(r" - ", 1) if " - " in raw_title else [raw_title]
+    parts = raw_title.rsplit(" - ", 1) if " - " in raw_title else [raw_title]
     if len(parts) == 2 and len(parts[1]) <= 24:
         return parts[0].strip(), parts[1].strip()
     return raw_title.strip(), default_source
