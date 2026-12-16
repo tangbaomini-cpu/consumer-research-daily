@@ -85,23 +85,34 @@ IPO_KEYWORDS = [
 
 # 6. 严选高质量创投 & 消费垂直公众号/媒体（命中时优先排序展示）
 PREMIUM_SOURCES = [
-    "36氪", "36Kr", "投资界", "清科", "IT桔子", "亿欧", "创业邦", "铅笔道", "鲸准",
-    "晚点", "LatePost", "FBIF", "小食代", "Foodaily", "刀法", "浪潮新消费",
-    "品牌星球", "消费界", "红餐网", "咖门", "窄门", "聚美丽", "青眼",
-    "联商网", "赢商网", "零售圈", "虎嗅", "钛媒体", "界面新闻", "财联社", "第一财经", "每日经济新闻",
+    # 头部创投 & 一级市场
+    "36氪", "36Kr", "36氪Pro", "36氪出海", "硬氪", "投中网", "经纬创投", "Tech星球",
+    "Z Potentials", "投资界", "清科", "IT桔子", "IT桔子每日投资速递", "亿欧",
+    "创业邦", "创业家", "甲子光年", "铅笔道", "鲸准", "ProBoost", "隔壁老投", "奇点折射",
+    # 消费垂直细分
+    "品观", "化妆品观察", "用户说了", "聚美丽", "青眼",
+    "Foodaily", "Foodaily每日食品", "FBIF", "小食代", "中国饮品快报",
+    "红餐网", "职业餐饮网", "咖门", "窄门",
+    "联商网", "职业零售网", "赢商网", "零售圈", "雨果网",
+    "品牌星球", "BrandStar", "魔镜洞察", "笔记侠", "刀法", "浪潮新消费", "消费界",
+    "佩妮", "生物通", "遇见生物合成",
+    # 主流财经
+    "晚点", "LatePost", "虎嗅", "钛媒体", "界面新闻", "财联社", "第一财经", "每日经济新闻", "东方财富网",
 ]
 
 # 7. Google News 定向高质量信源 + 赛道聚合查询矩阵（自动拼接 when:1d 或 when:3d）
 GOOGLE_NEWS_DEAL_QUERIES = [
-    '(36氪 OR 投资界 OR IT桔子 OR 亿欧 OR 创业邦 OR 铅笔道 OR 动脉网) 消费 融资',
+    '(36氪 OR 硬氪 OR 投中网 OR IT桔子 OR 投资界 OR 创业邦 OR 创业家 OR Tech星球) 消费 融资',
+    '(经纬创投 OR "Z Potentials" OR 36氪出海 OR 亿欧 OR 甲子光年 OR 品牌星球) (融资 OR 获投 OR 投资)',
     '消费 融资 (天使轮 OR Pre-A OR A轮 OR B轮 OR C轮 OR 战略投资 OR 数千万 OR 数亿元)',
-    '(食品饮料 OR 餐饮 OR 茶饮 OR 美妆 OR 消费电子 OR 户外 OR 宠物 OR 潮玩 OR 零售) (融资 OR 获投 OR 并购)',
+    '(食品饮料 OR 餐饮 OR 茶饮 OR 美妆 OR 消费电子 OR 户外 OR 宠物 OR 潮玩 OR 零售 OR 合成生物) (融资 OR 获投 OR 并购)',
     '(消费 OR 餐饮 OR 食品 OR 零售 OR 茶饮 OR 美妆 OR 宠物) (IPO OR 港交所 OR 递表 OR 挂牌 OR 招股书)',
 ]
 
 GOOGLE_NEWS_INDUSTRY_QUERIES = [
-    '(36氪 OR 晚点 OR 虎嗅 OR 界面新闻 OR 第一财经) (消费 OR 零售 OR 餐饮 OR 品牌)',
-    '(FBIF OR 小食代 OR 刀法研究所 OR 浪潮新消费 OR 品牌星球 OR 红餐网 OR 咖门 OR 联商网 OR 赢商网 OR 聚美丽 OR 青眼)',
+    '(36氪 OR 36氪出海 OR 硬氪 OR Tech星球 OR 晚点 OR 虎嗅 OR 界面新闻 OR 东方财富网) (消费 OR 零售 OR 餐饮 OR 出海 OR 品牌)',
+    '(品观 OR 化妆品观察 OR 用户说了 OR 中国饮品快报 OR Foodaily OR FBIF OR 小食代 OR 魔镜洞察)',
+    '(职业餐饮网 OR 红餐网 OR 职业零售网 OR 联商网 OR 雨果网 OR 品牌星球 OR 笔记侠 OR 刀法研究所)',
     '(茅台 OR 农夫山泉 OR 泡泡玛特 OR 胖东来 OR 蜜雪冰城 OR 霸王茶姬 OR 瑞幸 OR 东鹏饮料 OR 名创优品 OR 安踏)',
     '(社零 OR 消费数据 OR 促消费 OR 消费出海 OR 潮玩 OR 宠物经济 OR AI眼镜 OR 即时零售)',
 ]
@@ -109,5 +120,5 @@ GOOGLE_NEWS_INDUSTRY_QUERIES = [
 # 8. 默认邮件接收人
 DEFAULT_EMAIL_RECIPIENTS = [
     "lichuntao.97@163.com",
-    "tangbaomini@gmail.com",
+    "sherwood8@126.com",
 ]
