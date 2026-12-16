@@ -120,5 +120,4 @@ GOOGLE_NEWS_INDUSTRY_QUERIES = [
 # 8. 默认邮件接收人
 DEFAULT_EMAIL_RECIPIENTS = [
     "lichuntao.97@163.com",
-    "sherwood8@126.com",
 ]
