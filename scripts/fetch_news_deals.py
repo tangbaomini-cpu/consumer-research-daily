@@ -23,6 +23,7 @@ from config import (
     GOOGLE_NEWS_DEAL_QUERIES,
     GOOGLE_NEWS_INDUSTRY_QUERIES,
     IPO_KEYWORDS,
+    PREMIUM_SOURCES,
     SECTOR_KEYWORDS,
 )
 
@@ -214,10 +215,22 @@ def _fetch_sina_finance(start_dt: datetime) -> list[dict[str, Any]]:
     return items
 
 
+def _is_premium_source(source: str, title: str = "") -> bool:
+    combined = f"{source} {title}"
+    return any(ps.lower() in combined.lower() for ps in PREMIUM_SOURCES)
+
+
 def _dedupe(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """按标题去重，并在同时间窗口内优先保留严选优质创投/消费媒体信源。"""
     seen: set[str] = set()
     unique: list[dict[str, Any]] = []
-    for item in sorted(items, key=lambda x: x.get("ts", 0.0), reverse=True):
+    # 严选信源优先，其次按发布时间降序
+    ranked = sorted(
+        items,
+        key=lambda x: (1 if _is_premium_source(x.get("source", ""), x.get("title", "")) else 0, x.get("ts", 0.0)),
+        reverse=True,
+    )
+    for item in ranked:
         key = _normalize_title(item["title"])[:26]
         if not key or key in seen:
             continue
