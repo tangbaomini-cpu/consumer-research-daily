@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>消费行业投研日报 · Consumer Equity &amp; Primary Research</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- 顶部机构刊头 Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="masthead-top">
+        <div class="brand">
+          <div class="brand-kicker">CONSUMER RESEARCH BRIEFING · A-SHARE &amp; HK EQUITY + PRIMARY DEALS</div>
+          <h1 class="brand-title">消费行业投研日报</h1>
+        </div>
+        <div class="masthead-actions no-print">
+          <div class="archive-picker">
+            <label for="dateSelect">历史归档</label>
+            <select id="dateSelect" aria-label="选择历史报告日期">
+              <option value="latest">加载中...</option>
+            </select>
+          </div>
+          <button id="printBtn" class="btn-outline" type="button" title="打印或另存为 PDF 研报">导出 PDF / 打印</button>
+        </div>
+      </div>
+
+      <div class="masthead-meta">
+        <span class="meta-pill" id="issueCode">ISSUE —</span>
+        <span class="meta-pill accent" id="periodTag">每日 09:00 CST 自动更新</span>
+        <span class="meta-text" id="windowLabel">数据窗口加载中...</span>
+        <span class="meta-pill cost-pill right" id="costBadge" title="大模型 API 单次刷新与累计费用统计">本次刷新：—</span>
+      </div>
+
+      <nav class="section-nav no-print" aria-label="报告章节导航">
+        <a href="#sec-summary" class="nav-link active">核心研判</a>
+        <a href="#sec-secondary" class="nav-link">01 二级市场</a>
+        <a href="#sec-primary" class="nav-link">02 一级投融资 &amp; IPO</a>
+        <a href="#sec-news" class="nav-link">03 消费行业要闻</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content" id="appMain">
+    <!-- Loading / Error 占位 -->
+    <div id="statusBanner" class="status-banner hidden"></div>
+
+    <!-- Executive Summary -->
+    <section id="sec-summary" class="report-section">
+      <div class="summary-grid">
+        <div class="summary-lead card">
+          <div class="card-eyebrow">EXECUTIVE SUMMARY · 今日核心研判</div>
+          <h2 id="execHeadline" class="exec-headline">正在加载最新消费投研数据...</h2>
+          <ul id="execBullets" class="insight-list"></ul>
+        </div>
+
+        <div class="kpi-stack">
+          <div class="kpi-card">
+            <div class="kpi-label">A股消费龙头均值</div>
+            <div class="kpi-value" id="kpiAPct">—</div>
+            <div class="kpi-sub" id="kpiASub">追踪核心消费标的</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">港股消费龙头均值</div>
+            <div class="kpi-value" id="kpiHkPct">—</div>
+            <div class="kpi-sub" id="kpiHkSub">含新消费与出海龙头</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">一级市场披露案例</div>
+            <div class="kpi-value neutral" id="kpiDeals">—</div>
+            <div class="kpi-sub" id="kpiIpoSub">IPO / 并购动态 — 条</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">消费行业重点要闻</div>
+            <div class="kpi-value neutral" id="kpiNews">—</div>
+            <div class="kpi-sub" id="kpiTradeDate">行情截至 —</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: 二级市场 -->
+    <section id="sec-secondary" class="report-section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">SECTION 01 · SECONDARY MARKET</div>
+          <h2 class="section-title">消费二级市场行情与板块表现</h2>
+        </div>
+        <div class="section-note" id="secondaryTradeNote">涨红跌绿 · YTD 以去年末收盘价为基数</div>
+      </div>
+
+      <!-- 大盘基准锚点 -->
+      <div class="sub-heading">大盘指数 · 基准锚点</div>
+      <div id="indicesGrid" class="indices-grid"></div>
+
+      <!-- 消费细分板块 -->
+      <div class="sub-heading">
+        <span>核心消费细分板块表现</span>
+        <span class="sub-hint">Alpha 为相对深证成指的超额涨跌幅（pct）</span>
+      </div>
+      <div id="sectorsGrid" class="sectors-grid"></div>
+
+      <!-- 代表性消费龙头 -->
+      <div class="card table-card">
+        <div class="table-toolbar">
+          <div>
+            <div class="sub-heading inline">代表性消费龙头追踪（A股 + 港股）</div>
+            <span class="toolbar-summary" id="leaderSummary">—</span>
+          </div>
+          <div class="toolbar-controls no-print">
+            <div class="segmented" id="marketFilter" role="tablist">
+              <button type="button" class="seg-btn active" data-market="ALL">全部</button>
+              <button type="button" class="seg-btn" data-market="A">A股</button>
+              <button type="button" class="seg-btn" data-market="HK">港股</button>
+            </div>
+            <select id="sortSelect" class="sort-select" aria-label="排序方式">
+              <option value="pct">按当日涨跌排序</option>
+              <option value="w1_pct">按近5日涨跌排序</option>
+              <option value="ytd_pct">按 YTD 排序</option>
+              <option value="market_cap_bn">按总市值排序</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>标的 / 代码</th>
+                <th>市场</th>
+                <th>细分赛道</th>
+                <th class="num">最新价</th>
+                <th class="num">当日涨跌</th>
+                <th class="num">近5日</th>
+                <th class="num">YTD</th>
+                <th class="num">总市值(亿)</th>
+                <th class="center">近15日走势</th>
+              </tr>
+            </thead>
+            <tbody id="leadersBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 二级市场核心发现 -->
+      <div class="card insight-box">
+        <div class="card-eyebrow">KEY FINDINGS · 二级市场核心发现</div>
+        <ul id="secondaryInsights" class="insight-list"></ul>
+      </div>
+    </section>
+
+    <!-- Section 02: 一级市场投融资 & IPO -->
+    <section id="sec-primary" class="report-section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">SECTION 02 · PRIMARY MARKET &amp; EXITS</div>
+          <h2 class="section-title">消费一级市场投融资与 IPO / 并购动态</h2>
+        </div>
+        <div class="section-note" id="primaryWindowNote">国内消费投融资与退出端追踪</div>
+      </div>
+
+      <div id="primaryHeadlineBar" class="headline-bar"></div>
+
+      <div id="dealsGrid" class="deals-grid"></div>
+
+      <div class="primary-bottom-grid">
+        <div class="card insight-box">
+          <div class="card-eyebrow">PRIMARY OBSERVATION · 一级市场结构观察</div>
+          <ul id="primaryNotes" class="insight-list"></ul>
+        </div>
+
+        <div class="card insight-box">
+          <div class="card-eyebrow">IPO &amp; M&amp;A TRACKER · 退出端与并购动态</div>
+          <div id="ipoList" class="ipo-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: 消费行业重点要闻 -->
+    <section id="sec-news" class="report-section">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">SECTION 03 · INDUSTRY INTELLIGENCE</div>
+          <h2 class="section-title">消费行业重点要闻与产业链动态</h2>
+        </div>
+        <div id="newsSectorTabs" class="chip-bar no-print"></div>
+      </div>
+
+      <div id="newsGrid" class="news-grid"></div>
+    </section>
+  </main>
+
+  <footer class="report-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>消费行业投研日报 · Automated Consumer Research</strong>
+        <p id="footerMeta">每日 09:00 CST 自动更新（周一自动覆盖上周五至周末 72 小时全量信息）。</p>
+      </div>
+      <div class="footer-col right">
+        <p>数据来源：腾讯财经、东方财富、新浪财经、Google News 公开财经媒体聚合。</p>
+        <p>免责声明：本报告由自动化系统抓取与整理，仅供投研信息参考，不构成任何投资建议。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
