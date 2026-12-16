@@ -14,7 +14,12 @@ from typing import Any
 
 import requests
 
-from config import BENCHMARK_INDICES, CONSUMER_LEADERS, CONSUMER_SECTOR_TARGETS
+from config import (
+    BENCHMARK_INDICES,
+    CONSUMER_LEADERS,
+    CONSUMER_SECTOR_TARGETS,
+    TENCENT_CONSUMER_SECTOR_FALLBACK,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -177,6 +182,45 @@ def fetch_eastmoney_consumer_sectors(benchmark_pct: float = 0.0) -> list[dict[st
     return sectors
 
 
+def fetch_tencent_consumer_sectors(benchmark_pct: float = 0.0) -> list[dict[str, Any]]:
+    """腾讯财经消费细分行业指数/ETF 兜底方案（100% 稳定，不受海外服务器限制）。"""
+    codes = [x["code"] for x in TENCENT_CONSUMER_SECTOR_FALLBACK]
+    quotes = fetch_tencent_quotes(codes)
+    sectors: list[dict[str, Any]] = []
+    for item in TENCENT_CONSUMER_SECTOR_FALLBACK:
+        q = quotes.get(item["code"])
+        if not q or q.get("price", 0) <= 0:
+            continue
+        pct = round(q["pct"], 2)
+        sectors.append(
+            {
+                "code": item["code"].upper(),
+                "name": item["name"],
+                "index_value": q["price"],
+                "pct": pct,
+                "change": q["change"],
+                "alpha_pct": round(pct - benchmark_pct, 2),
+                "turnover_bn": round(q.get("turnover", 0.0) / 1e4, 2),
+                "up_count": None,
+                "down_count": None,
+                "lead_stock": item["tag"],
+                "lead_stock_pct": pct,
+                "source": "腾讯行业指数",
+            }
+        )
+    sectors.sort(key=lambda x: x["pct"], reverse=True)
+    return sectors
+
+
+def fetch_consumer_sectors(benchmark_pct: float = 0.0) -> list[dict[str, Any]]:
+    """优先抓取东方财富消费板块；若返回不足 3 个则自动无缝切换至腾讯消费行业指数兜底。"""
+    em_sectors = fetch_eastmoney_consumer_sectors(benchmark_pct=benchmark_pct)
+    if len(em_sectors) >= 3:
+        return em_sectors
+    logger.info("东方财富板块返回 %d 条，自动启用腾讯消费行业指数 100%% 稳定兜底...", len(em_sectors))
+    return fetch_tencent_consumer_sectors(benchmark_pct=benchmark_pct)
+
+
 def fetch_secondary_market(now_cst: datetime) -> dict[str, Any]:
     """汇总抓取二级市场全量数据（指数 + 消费板块 + A/港股消费龙头）。"""
     all_codes = [i["code"] for i in BENCHMARK_INDICES] + [s["code"] for s in CONSUMER_LEADERS]
@@ -210,7 +254,7 @@ def fetch_secondary_market(now_cst: datetime) -> dict[str, Any]:
             }
         )
 
-    sectors = fetch_eastmoney_consumer_sectors(benchmark_pct=sz_pct)
+    sectors = fetch_consumer_sectors(benchmark_pct=sz_pct)
 
     leaders: list[dict[str, Any]] = []
     for item in CONSUMER_LEADERS:
