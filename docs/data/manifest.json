@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 20:39:58 CST",
+  "updated_at": "2026-12-16 20:54:17 CST",
   "latest_date": "2026-12-16",
   "total_issues": 1,
-  "total_cost_cny": 0.0142,
-  "avg_daily_cost_cny": 0.0142,
+  "total_cost_cny": 0.0121,
+  "avg_daily_cost_cny": 0.0121,
   "reports": [
     {
       "date": "2026-12-16",
@@ -12,11 +12,11 @@
       "issue_code": "CR-2026W51-1216",
       "is_weekend_rollup": false,
       "period_tag": "周三晨报 · 过去24小时",
-      "headline": "消费板块普跌，一级市场聚焦宠物与消费电子转型",
+      "headline": "消费电子逆势领涨，传统消费承压，一级市场聚焦宠物与智能硬件",
       "deal_count": 2,
       "news_count": 18,
-      "cost_cny": 0.0142,
-      "total_tokens": 3619,
+      "cost_cny": 0.0121,
+      "total_tokens": 3452,
       "model": "deepseek-chat",
       "file": "data/2026-12-16.json"
     }
