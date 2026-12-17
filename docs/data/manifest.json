@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-16 21:01:52 CST",
-  "latest_date": "2026-12-16",
-  "total_issues": 1,
-  "total_cost_cny": 0.0125,
-  "avg_daily_cost_cny": 0.0125,
+  "updated_at": "2026-12-17 09:44:36 CST",
+  "latest_date": "2026-12-17",
+  "total_issues": 2,
+  "total_cost_cny": 0.0252,
+  "avg_daily_cost_cny": 0.0126,
   "reports": [
+    {
+      "date": "2026-12-17",
+      "date_cn": "2026年12月17日",
+      "weekday": "周四",
+      "issue_code": "CR-2026W51-1217",
+      "is_weekend_rollup": false,
+      "period_tag": "周四晨报 · 过去24小时",
+      "headline": "消费电子领涨，食品IPO趋严，一级市场聚焦宠物新消费",
+      "deal_count": 1,
+      "news_count": 18,
+      "cost_cny": 0.0127,
+      "total_tokens": 3460,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-17.json"
+    },
     {
       "date": "2026-12-16",
       "date_cn": "2026年12月16日",
