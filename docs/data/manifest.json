@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-17 09:44:36 CST",
-  "latest_date": "2026-12-17",
-  "total_issues": 2,
-  "total_cost_cny": 0.0252,
-  "avg_daily_cost_cny": 0.0126,
+  "updated_at": "2026-12-18 09:44:20 CST",
+  "latest_date": "2026-12-18",
+  "total_issues": 3,
+  "total_cost_cny": 0.0412,
+  "avg_daily_cost_cny": 0.0137,
   "reports": [
+    {
+      "date": "2026-12-18",
+      "date_cn": "2026年12月18日",
+      "weekday": "周五",
+      "issue_code": "CR-2026W51-1218",
+      "is_weekend_rollup": false,
+      "period_tag": "周五晨报 · 过去24小时",
+      "headline": "消费板块普涨，百货酒店领跑，一级市场咖啡精酿与电商零售获融资",
+      "deal_count": 2,
+      "news_count": 18,
+      "cost_cny": 0.016,
+      "total_tokens": 3817,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-18.json"
+    },
     {
       "date": "2026-12-17",
       "date_cn": "2026年12月17日",
