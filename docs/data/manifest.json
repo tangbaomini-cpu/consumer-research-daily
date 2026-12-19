@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-18 09:44:20 CST",
-  "latest_date": "2026-12-18",
-  "total_issues": 3,
-  "total_cost_cny": 0.0412,
-  "avg_daily_cost_cny": 0.0137,
+  "updated_at": "2026-12-19 09:44:05 CST",
+  "latest_date": "2026-12-19",
+  "total_issues": 4,
+  "total_cost_cny": 0.0619,
+  "avg_daily_cost_cny": 0.0155,
   "reports": [
+    {
+      "date": "2026-12-19",
+      "date_cn": "2026年12月19日",
+      "weekday": "周六",
+      "issue_code": "CR-2026W51-1219",
+      "is_weekend_rollup": false,
+      "period_tag": "周六晨报 · 过去24小时",
+      "headline": "消费防御属性凸显，旅游酒店领涨，一级市场咖啡与智能硬件受关注",
+      "deal_count": 7,
+      "news_count": 18,
+      "cost_cny": 0.0207,
+      "total_tokens": 4677,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-19.json"
+    },
     {
       "date": "2026-12-18",
       "date_cn": "2026年12月18日",
