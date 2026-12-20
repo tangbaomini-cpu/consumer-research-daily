@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-19 09:44:05 CST",
-  "latest_date": "2026-12-19",
-  "total_issues": 4,
-  "total_cost_cny": 0.0619,
-  "avg_daily_cost_cny": 0.0155,
+  "updated_at": "2026-12-20 09:38:55 CST",
+  "latest_date": "2026-12-20",
+  "total_issues": 5,
+  "total_cost_cny": 0.0767,
+  "avg_daily_cost_cny": 0.0153,
   "reports": [
+    {
+      "date": "2026-12-20",
+      "date_cn": "2026年12月20日",
+      "weekday": "周日",
+      "issue_code": "CR-2026W51-1220",
+      "is_weekend_rollup": false,
+      "period_tag": "周日晨报 · 过去24小时",
+      "headline": "消费防御属性凸显，白酒龙头领涨，一级市场聚焦潮玩IP与餐饮多品牌",
+      "deal_count": 1,
+      "news_count": 18,
+      "cost_cny": 0.0148,
+      "total_tokens": 3649,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-20.json"
+    },
     {
       "date": "2026-12-19",
       "date_cn": "2026年12月19日",

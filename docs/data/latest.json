@@ -1,45 +1,45 @@
 {
   "meta": {
-    "report_date": "2026-12-19",
-    "report_date_cn": "2026年12月19日",
-    "weekday": "周六",
-    "issue_code": "CR-2026W51-1219",
+    "report_date": "2026-12-20",
+    "report_date_cn": "2026年12月20日",
+    "weekday": "周日",
+    "issue_code": "CR-2026W51-1220",
     "is_weekend_rollup": false,
     "lookback_days": 1,
-    "period_tag": "周六晨报 · 过去24小时",
-    "window_label": "12月18日 09:00 — 12月19日 09:00",
-    "generated_at": "2026-12-19 09:44:05 CST"
+    "period_tag": "周日晨报 · 过去24小时",
+    "window_label": "12月19日 09:00 — 12月20日 09:00",
+    "generated_at": "2026-12-20 09:38:55 CST"
   },
   "analysis": {
     "mode": "llm",
     "mode_label": "AI 机构研报引擎（deepseek-chat）",
     "cost": {
       "model": "deepseek-chat",
-      "prompt_tokens": 2704,
+      "prompt_tokens": 2314,
       "cache_hit_tokens": 256,
-      "completion_tokens": 1973,
-      "total_tokens": 4677,
-      "cost_cny": 0.0207,
+      "completion_tokens": 1335,
+      "total_tokens": 3649,
+      "cost_cny": 0.0148,
       "currency": "CNY",
       "pricing_note": "DeepSeek-V3 口径（输入¥2/M，缓存¥0.2/M，输出¥8/M）"
     },
-    "executive_headline": "消费防御属性凸显，旅游酒店领涨，一级市场咖啡与智能硬件受关注",
+    "executive_headline": "消费防御属性凸显，白酒龙头领涨，一级市场聚焦潮玩IP与餐饮多品牌",
     "executive_bullets": [
-      "旅游酒店板块以1.85%涨幅领跑，相对上证指数超额收益达2.69个百分点，食品饮料、中证白酒分别上涨0.44%、0.34%，消费防御属性凸显。",
-      "A股消费龙头表现分化：贵州茅台涨2.02%、伊利股份涨1.56%，但创业板指下跌1.19%，名创优品、美团-W分别下跌1.57%、1.03%，新零售与本地生活承压。",
-      "一级市场咖啡赛道热度延续，云南咖啡产区直购平台拟A轮融资1000万—1500万元，石林漫咖花园启动Pre-A轮，咖啡文旅融合场景受资本关注。",
-      "智能硬件与IP消费活跃：形意智能完成数千万元Pre-A轮融资并获数亿元广告资源，泡泡玛特涨2.39%但YTD仍跌27.01%，IP变现与科技融合成主线。"
+      "12月19日消费板块整体跑赢大盘，旅游酒店（+1.85%，超额+2.69pct）、食品饮料（+0.44%，超额+1.28pct）领涨，显示资金防御性配置需求。",
+      "白酒龙头表现强势，贵州茅台涨2.02%且YTD+14.57%，山西汾酒涨1.72%，但五粮液YTD-26.33%分化明显，高端酒韧性优于次高端。",
+      "一级市场单日仅披露1起融资（克洛诺斯C轮），金额未透露，投融资热度低迷；IPO端若羽臣港股IPO推进，但植物医生深主板IPO终止，美妆个护资本化路径承压。",
+      "产业动态聚焦潮玩IP出海（泡泡玛特美国旗舰店开业、春晚联名）与餐饮多品牌战略（幸运咖换帅），头部企业通过IP运营和渠道创新寻求增量。"
     ],
-    "primary_headline": "一级市场消费投融资聚焦咖啡产业链与智能硬件，早期项目主导，退出端IPO分化",
+    "primary_headline": "一级市场投融资清淡，单日仅1起C轮融资，潮玩IP与餐饮多品牌成少数活跃赛道",
     "primary_notes": [
-      "本期一级市场融资以A轮及以前早期项目为主，咖啡赛道出现产区直购平台与文旅融合场景两类标的，单笔金额在1000万—1500万元区间，资本对供应链整合与场景创新保持敏感。",
-      "退出端IPO呈现结构性分化：餐饮标的IPO纷纷折戟背景下，袁记食品凭借供应链故事脱颖而出；手机配件零售商Starwise拟明年1月挂牌，消费电子渠道商上市路径仍通。"
+      "一级市场结构观察：12月18日仅克洛诺斯完成数亿人民币C轮融资，金额未透露，投资方未披露，反映消费投融资仍处低位，资金向后期成熟项目集中。",
+      "退出端/IPO观察：若羽臣港股IPO推进，但向自有品牌转型致销售费用率攀升；植物医生深主板IPO终止，销售费超8亿、研发不足6000万，美妆个护企业资本化面临盈利质量考验。"
     ],
     "secondary_insights": [
-      "板块轮动与超额收益归因：旅游酒店（+1.85%，alpha +2.69pct）显著跑赢，食品饮料（+0.44%，alpha +1.28pct）与中证白酒（+0.34%，alpha +1.18pct）同步获得超额收益，反映资金在弱市中向确定性消费板块集中。",
-      "A/港股龙头表现分化：贵州茅台（+2.02%）、伊利股份（+1.56%）等必需消费龙头领涨，而名创优品（-1.57%）、美团-W（-1.03%）等新零售与本地生活标的下跌，港股通消费仅涨0.34%，显示市场对可选消费与平台经济仍偏谨慎。",
-      "YTD估值与趋势特征：贵州茅台YTD +14.57%、伊利股份+24.27%、美的集团+26.18%等必需消费龙头年内正收益，而创业板指YTD -27.0%、名创优品-48.27%、中国中免-44.22%，估值分化加剧，资金持续向低估值防御品种迁移。",
-      "资金面或催化观察：泡泡玛特涨2.39%但YTD -27.01%，星星人上春晚等IP事件或带来短期催化；咖啡赛道融资活跃与星巴克前CEO投资咖啡馆等信号，显示一级市场对餐饮供应链及品牌创新的关注度回升。"
+      "板块轮动与超额收益归因：旅游酒店（+1.85%）超额收益2.69pct居首，食品饮料（+0.44%）超额1.28pct，反映市场对消费复苏预期升温，资金从成长板块向防御性消费切换。",
+      "A/港股龙头表现分化：A股茅台（+2.02%）、汾酒（+1.72%）领涨，港股泡泡玛特（+2.39%）、海底捞（+1.7%）反弹，但美团（-1.03%）、名创优品（-1.57%）下跌，新零售与本地生活承压。",
+      "YTD估值与趋势特征：茅台YTD+14.57%、伊利+24.27%、美的+26.18%等必选消费龙头录得正收益，而创业板指YTD-27.0%、深证成指-20.72%，消费防御属性凸显；中国中免YTD-44.22%、名创优品-48.27%深度回调。",
+      "资金面或催化观察：白酒终端价小幅回升（古井贡古20反弹、五粮液两大单品齐升），茅台2027年渠道转型战略提前释放，关注春节旺季备货及潮玩IP春晚联名催化。"
     ]
   },
   "secondary": {
@@ -869,353 +869,247 @@
     ]
   },
   "primary": {
-    "headline": "一级市场消费投融资聚焦咖啡产业链与智能硬件，早期项目主导，退出端IPO分化",
+    "headline": "一级市场投融资清淡，单日仅1起C轮融资，潮玩IP与餐饮多品牌成少数活跃赛道",
     "notes": [
-      "本期一级市场融资以A轮及以前早期项目为主，咖啡赛道出现产区直购平台与文旅融合场景两类标的，单笔金额在1000万—1500万元区间，资本对供应链整合与场景创新保持敏感。",
-      "退出端IPO呈现结构性分化：餐饮标的IPO纷纷折戟背景下，袁记食品凭借供应链故事脱颖而出；手机配件零售商Starwise拟明年1月挂牌，消费电子渠道商上市路径仍通。"
+      "一级市场结构观察：12月18日仅克洛诺斯完成数亿人民币C轮融资，金额未透露，投资方未披露，反映消费投融资仍处低位，资金向后期成熟项目集中。",
+      "退出端/IPO观察：若羽臣港股IPO推进，但向自有品牌转型致销售费用率攀升；植物医生深主板IPO终止，销售费超8亿、研发不足6000万，美妆个护企业资本化面临盈利质量考验。"
     ],
     "deals": [
       {
         "case_id": "CASE 01",
-        "company": "云南咖啡产区直购平台",
-        "title": "买家电、上京东。买咖啡，来云南咖啡产区直购平台，雲楷主导的“云南咖啡产区直购平台”项目拟启动A轮融资，募资1000万—1500万元",
-        "sector": "餐饮茶饮",
-        "round": "A轮",
-        "amount": "1000万—1500万元",
-        "investors": "未披露",
-        "summary": "",
-        "highlights": [
-          "产区直购模式缩短咖啡供应链，契合性价比消费趋势，但需验证规模化履约能力。",
-          "募资规模适中，适合早期区域扩张，资本关注点在于产地资源整合与渠道效率。",
-          "咖啡赛道一级市场热度延续，供应链创新项目受资本青睐。"
-        ],
-        "source": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBraHozaXg0Z1BuZHlQbFktbG9ZVDlPc2ZtaHNiTTByRkpLTC1BS0NFbFEta3J3c2V1dDhnNHM1ZDZ0RVlLakh2Zi01NzgxcDNE?oc=5",
-        "published_at": "2026-12-18 19:15",
-        "published_date": "2026-12-18"
-      },
-      {
-        "case_id": "CASE 02",
-        "company": "石林漫咖花园",
-        "title": "石林漫咖花园超级文旅流量窗口项目拟启动天使/Pre-A轮融资，定位“咖啡文旅融合场景运营商”",
-        "sector": "餐饮茶饮",
-        "round": "Pre-A轮",
-        "amount": "未透露",
-        "investors": "未披露",
-        "summary": "",
-        "highlights": [
-          "定位咖啡文旅融合场景运营商，探索“咖啡+旅游”复合业态，差异化定位明显。",
-          "文旅流量窗口项目依赖线下客流，资本关注其场景运营与变现能力。",
-          "咖啡消费与文旅结合成为新趋势，但项目早期阶段需关注现金流与扩张节奏。"
-        ],
-        "source": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvWTIyOUdxUFRkaE9tS213X09UQnNuQ2lic2NoTWpCZE55V2FkaGtSMFpiY1AyTTlYQ0RyNlZ3SmxBeGxabDhjQ2NDaGMyUFFi?oc=5",
-        "published_at": "2026-12-18 11:07",
-        "published_date": "2026-12-18"
-      },
-      {
-        "case_id": "CASE 03",
-        "company": "形意智能",
-        "title": "一家公司，两条增长路径：形意智能完成数千万元Pre-A轮融资，布局时尚智能配饰品牌UPFO",
+        "company": "克洛诺斯",
+        "title": "消费领域投融资日报（12月18日）：克洛诺斯完成数亿人民币C轮融资",
         "sector": "综合消费",
-        "round": "Pre-A轮",
-        "amount": "数千万元",
+        "round": "C轮",
+        "amount": "数亿人民币",
         "investors": "未披露",
         "summary": "",
         "highlights": [
-          "布局时尚智能配饰品牌UPFO，探索智能硬件与时尚消费融合，产品差异化定位。",
-          "另获数亿元广告资源支持，资本协同效应显著，有助于品牌快速起量。",
-          "智能眼镜厂商计划推出全彩AI眼镜，消费电子创新赛道持续吸引早期资本。"
-        ],
-        "source": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwQ1cwZ295WF9lSEJIcEFWVEZtdlB2VXhaQy1TempXVHdHS0dlS29MaDhvOG9LeHV2WTZQOHRhbEw0ZEh6bDJzazlfQ0p5VDZ2?oc=5",
-        "published_at": "2026-12-18 10:31",
-        "published_date": "2026-12-18"
-      },
-      {
-        "case_id": "CASE 04",
-        "company": "形意智能",
-        "title": "形意智能完成数千万元Pre-A轮融资，另获数亿元广告资源支持UPFO品牌",
-        "sector": "综合消费",
-        "round": "Pre-A轮",
-        "amount": "数千万元",
-        "investors": "未披露",
-        "summary": "",
-        "highlights": [
-          "与CASE 03为同一公司，额外获得数亿元广告资源，体现资本对品牌营销端的重仓支持。",
-          "广告资源注入可降低获客成本，但需观察转化效率与品牌复购。",
-          "智能硬件品牌早期融资结合资源型投资，反映一级市场对流量协同的重视。"
+          "C轮数亿人民币融资，表明公司已进入成长期后期，商业模式获资本认可，但具体业务细节未披露，需关注其综合消费领域的具体赛道。",
+          "投资方未披露，或反映当前一级市场机构出手谨慎，资金集中向头部项目倾斜，C轮融资有助于公司加速扩张或准备Pre-IPO。",
+          "在消费投融资整体低迷背景下，单笔数亿级C轮融资释放积极信号，综合消费领域仍存结构性机会。"
         ],
         "source": "Sohu",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTVIVkkyNjZIRlFMVUNVdkY4bkJpVDBLVmI1Mk1OT0xFakFtN3dqNU5JZlJaRzdpVGZXSWxNWmNnUGliVDBsMHpkTnM1MWo3aWFOYzNHZ0VTQWd4Qm1DdVF3MWkyT1M2REFaYWhJWUZaR1NWTUEwcnBTRGZyQjZobFZhZnI4Rmp2?oc=5",
-        "published_at": "2026-12-19 00:35",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWQ5RjFmbDE3UVpFSWFlN3NkQWo1M0Y1Tm5rWVFTY1BVNU41Si01SWVuZjd5Y1ZrR1VZNmhNd3g5b2g0Sk1KRnVKVGlaVGNZNW42emlqVktSdzdYOUtjekpOUE9IaGJleW1OU2t3Q2k2VU1va0xMTnJDWnl1ekNhN095STE4YlZa?oc=5",
+        "published_at": "2026-12-19 15:01",
         "published_date": "2026-12-19"
-      },
-      {
-        "case_id": "CASE 05",
-        "company": "美丽田园",
-        "title": "美丽田园扩大并购及合作范围，布局女性健康消费市场",
-        "sector": "综合消费",
-        "round": "未披露",
-        "amount": "未透露",
-        "investors": "未披露",
-        "summary": "",
-        "highlights": [
-          "扩大并购及合作范围，布局女性健康消费市场，延伸美丽田园服务生态。",
-          "女性健康消费赛道高成长，并购整合能力成为竞争关键。",
-          "综合消费服务商通过外延并购寻找第二增长曲线，行业整合趋势延续。"
-        ],
-        "source": "Sohu",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUxRY0NPUHRjYkhPOGstclprbDVvR0hpYjhYQWVJSmV0d3BtLWRkUG5KNHlTMkYxRTNkMDhtRnJyZjA1U0JONUx5N0VXRkxwREJrQ29yTXdCSzZBOUxaZDlfMmltanlnelU1UWVPeTBOSndJTDJRVm9ac0NLT1AzamU1VVc0ckF3?oc=5",
-        "published_at": "2026-12-18 19:48",
-        "published_date": "2026-12-18"
-      },
-      {
-        "case_id": "CASE 06",
-        "company": "形意智能",
-        "title": "智能眼镜厂商形意智能完成数千万元Pre-A轮融资，计划推出全彩AI眼镜",
-        "sector": "消费电子 / 智能硬件",
-        "round": "Pre-A轮",
-        "amount": "数千万元",
-        "investors": "未披露",
-        "summary": "",
-        "highlights": [
-          "智能眼镜厂商计划推出全彩AI眼镜，切入消费电子智能硬件赛道。",
-          "AI眼镜处于渗透早期，技术迭代与供应链成本控制是核心壁垒。",
-          "消费电子创新品类获资本关注，但需关注量产与渠道落地能力。"
-        ],
-        "source": "VR陀螺",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15cFc4aGVmSHNKN0xCNkdEa2hoazVWalFfbWlqUkVTT2k3a0RSMzliOXp0OWVHWU80QWcyR0JMUW9DOS1SeXI0cHh6OA?oc=5",
-        "published_at": "2026-12-18 12:59",
-        "published_date": "2026-12-18"
-      },
-      {
-        "case_id": "CASE 07",
-        "company": "天元宠物",
-        "title": "从渠道叠加到经营闭环：天元宠物并购淘通科技的协同价值与整合考验",
-        "sector": "潮玩IP / 宠物新消费",
-        "round": "未披露",
-        "amount": "未透露",
-        "investors": "未披露",
-        "summary": "",
-        "highlights": [
-          "并购淘通科技，从渠道叠加到经营闭环，宠物新消费赛道整合提速。",
-          "协同价值在于渠道与供应链互补，但整合考验管理能力与文化融合。",
-          "宠物经济高景气，并购成为上市公司拓展品类与渠道的重要手段。"
-        ],
-        "source": "Sohu",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQemhEQ3lLeWJteHYteVM4XzkycmJWNUgwdTJLdjM1V1dtTEdaanQwQjFhU3BPVmprMkN6UWlfUGtDWWNaRVotZDY3WTdMQUpCdzZ2VEJxb3IyOEZEQzZnRkhfRnBNb2RKNzZsdEFiSFh3QjZOMEQ3SnVOSHJSUUVsaFBUbDdidEFpV29aLQ?oc=5",
-        "published_at": "2026-12-18 10:50",
-        "published_date": "2026-12-18"
       }
     ],
     "ipo_ma_events": [
       {
-        "title": "手机配件零售商 Starwise拟明年1月挂牌上市",
-        "sector": "商贸零售 / 电商渠道",
-        "summary": "",
-        "source": "KLSE Screener",
-        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYXcxaWc3b0Z2dTh4OWJ6TkYtMV96UUtrTVdHOG1UM3NlWTBRZ1NCYVdHbkQ4RWt6cjl0QllJQVNicU5CU1FXUVA5R0NPdDdUbk5LNHFiREhhSm5iZjk4TmdiYTZad3c3RmJ2ZWlzWE56R2NacWJMREk1NkFsdjh0QWVUcFduWjRBU1BubUFkeDhwbnQ3bFk4b0VhcjhacjVJUUIxd1pja1NVNmNaQzZkX2lVWWlCbHI1SlZ0ZkNoZVNwRHloN1ZXR3pHTmNlUnV4aXUzNVlaMUFEeEMwcy1QNFcwbW9yT1ZXemxkQXlGeXhaNFNqcWp0ajBEelY3WEJJY3JDQlpib201c2hUVVEwWHozNUZDOHFlbHdJRkd5b3U?oc=5",
-        "published_at": "2026-12-18 18:00"
-      },
-      {
-        "title": "餐饮标的IPO纷纷折戟，袁记食品为何能够脱颖而出？",
-        "sector": "食品饮料",
-        "summary": "",
-        "source": "中金在线",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVlhwYWNIWGtvRlNwWnJ6V1l3VlV4SFJjdWJsNG9hX1UyN3VMcnY2d3dDaE02ZmxiTXBBMWJUS3BNT2ZXOWFsNzF6amgyNERUaXRWQTBYUzlwd2pla2ZZZFdDLWZMek96eHc?oc=5",
-        "published_at": "2026-12-18 17:23"
-      },
-      {
-        "title": "VR电影将成为新的电影消费形态！青岛电影学院实践教学基地在山海奇遇VR体验馆签约挂牌",
+        "title": "若羽臣港股IPO：向自有品牌转型 销售费用率持续攀升",
         "sector": "综合消费",
         "summary": "",
-        "source": "凤凰网青岛",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hbUFhMnp1RXFRWU40Vlh0TXdtb2RpOWo0SDZlUmN1SEtaT1NVZzNaRk9rRDhqRm9rVjlUYkdZT0t0ME52dEpGaWN3?oc=5",
-        "published_at": "2026-12-18 16:54"
+        "source": "东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tWHBrMUUwNUJ2a0pVdktKZjFCQVQ1Y2tQWTVjQWhhM3pELXl6S2d2bmVQa19jNG1pSnF3b25HbUo2UDlKTzNUcVZWTjMzMHdqMkZCWGp6MjR5WS1JSWpvbm9qdw?oc=5",
+        "published_at": "2026-12-20 09:01"
+      },
+      {
+        "title": "哈尔滨病猪肉事件被挂牌督办，江苏盐城又曝一货车拉病死猪，食品安全大意不得",
+        "sector": "食品饮料",
+        "summary": "",
+        "source": "新浪网",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiM21zNFAwZXZnNUloSW1NM09UbWcxeUFKMTdHSTlTMVRwS1RKUWJ6WHBsbHZKYk5YRXhhckttSUcxaDhUcUp5RXEybVBZbUxEVm1MQkZtVUNTNXlOOXg4N0prU0dGNlgxWjl5SnRFbC0ta3c?oc=5",
+        "published_at": "2026-12-20 08:41"
+      },
+      {
+        "title": "销售费超8亿、研发不足6000万，护肤品公司植物医生深主板IPO终止",
+        "sector": "美妆个护",
+        "summary": "",
+        "source": "凤凰网财经",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PODdfSzBheTQ1V0tNWkZDTjlpd2E3WVRHaElZZ2huZlpxVXBsN0JpTE5PZWFaekZwa0k1N0NDUms3XzA0VWdUcjVwb3dEWlRU?oc=5",
+        "published_at": "2026-12-19 19:56"
+      },
+      {
+        "title": "宜昌这家电解液厂，29号要去香港挂牌",
+        "sector": "消费电子 / 智能硬件",
+        "summary": "",
+        "source": "凤凰网财经",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HbDZBZHhIcGhpODJNN01YNXQ4aUgwVF9yWlhyazl6X1loX1RadWNHS29pVzFoNDZqeHBIY2FscDNWdkpfWjFoUFVuc1FHNDdj?oc=5",
+        "published_at": "2026-12-19 16:26"
       }
     ]
   },
   "industry_news": [
     {
-      "id": "NEWS-01",
-      "title": "人均70元的“日式火锅”，加速杀入商场？",
-      "sector": "餐饮茶饮",
-      "summary": "",
-      "takeaway": "日式火锅人均70元加速进商场，平价餐饮连锁化趋势延续，关注供应链标准化与翻台率。",
-      "source": "CBNData-第一财经商业数据中心",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qMWJub19QVVd2N2xxSzdJU2tObTZmcm5ZZlNFbllLOXlqeGszSDBURGd4bjdOZGdSZnRUX1MzOXRHYjhGUTZMSDlWTWlEX1h0SWc?oc=5",
-      "published_at": "2026-12-19 04:06"
-    },
-    {
       "id": "NEWS-02",
-      "title": "负15亿！从资本宠儿到资不抵债，“北美传奇咖啡”啃不动中国市场？",
-      "sector": "餐饮茶饮",
+      "title": "星星人“破圈”春晚 泡泡玛特将推出联名潮玩",
+      "sector": "潮玩IP / 宠物新消费",
       "summary": "",
-      "takeaway": "北美传奇咖啡资不抵债，警示外资咖啡品牌本土化不足，国内咖啡竞争进入洗牌期。",
-      "source": "CBNData-第一财经商业数据中心",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03M084M0UtLVBGSjZReW1HalpNRkktZmZjV1NZLXE0endRRXJsTkF6bjBnX3RWalBqY1htZTlDSzh5Z19OU05HS05aT09RbG4tNjRiMg?oc=5",
-      "published_at": "2026-12-19 04:03"
+      "takeaway": "泡泡玛特借春晚IP破圈，联名潮玩有望提升品牌曝光与春节销售，强化IP运营壁垒。",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0MElKbEl3RENCTkRnNTNnZEFTNWViZkM4a0NQRTRodG1yd3h4M0cyV3NzTTM3MjNUTFdiM2tfUnd1Nk5PN1FmRA?oc=5",
+      "published_at": "2026-12-20 03:43"
     },
     {
-      "id": "NEWS-05",
-      "title": "星巴克前CEO霍华德投了家咖啡馆，杭州第四座山姆落地，嘉士伯卖掉加拿大业务，CJ会长称未来三年决定集团命运，Beyond Meat创始人卸任CEO",
-      "sector": "餐饮茶饮",
-      "summary": "",
-      "takeaway": "星巴克前CEO投资咖啡馆、山姆杭州四店落地，咖啡与会员店业态仍获资本与产业资本关注。",
-      "source": "小食代",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOQk1Hd1Nsb2RyY05ZVzFNbHV4WXlab1VVNHJPclB6VkNvakFRcXVHSmlEZmltZHFuY1k2MWFBRWhWYkhWVEw3UUVlMV85NHg5M1NmOTgzR1d3aWxhUm5sSnlqamNYZGdRUGNmQ0VadVBkb29jNHpOSVdIZ3NsNmdOTGRHd0ZSSjJZeTJVUlh5ekxrLV81cHo0R1ZtbHo4c0JfTVFFejJWWkJZTlFSam8xTmV6MzQ5SHF3U3c0aFVCcHhyN0ZxSWxoZ2VqMUVrN29SVXZZVUNwNVFzRzBoT2hPY0xGbTBuT0VKbWlQWFp6LWRjWnlscWpqemkxT0l3b1dMNzNueDVxU0Y0bU1fYXJ1M0ZkazVXdXVRRmhqZUoxaGZ0UWVqc0pPY2FLN2NNRkdwcmRLWnNRTmZBMTRlN1did0xQMTJwcHpmTU9pYm1OLUw?oc=5",
-      "published_at": "2026-12-18 23:03"
-    },
-    {
-      "id": "NEWS-08",
-      "title": "运动品牌代工厂，困在2026年",
-      "sector": "服饰鞋履 / 户外运动",
-      "summary": "",
-      "takeaway": "运动品牌代工厂困于2026年，订单与成本压力凸显，制造端盈利分化加剧。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZEF5cWxGWHJkaXZWVW55UEd4NEd1Ty1tT1dGTzJvaEFMbzlKZGk5R2lRR05ZSTFveEJoQUs1dXM2Z0gyVllKaTJoczRXR01C?oc=5",
-      "published_at": "2026-12-18 21:04"
-    },
-    {
-      "id": "NEWS-13",
-      "title": "当零售优势被击穿后，商超该何去何从？",
+      "id": "NEWS-20",
+      "title": "胖东来许昌生活广场店延迟至2027年2月22日关闭",
       "sector": "商贸零售 / 电商渠道",
       "summary": "",
-      "takeaway": "零售优势被击穿后商超转型迫在眉睫，关注会员店、折扣店等新业态分流。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qemtMMGZ2Z2MyN3BHdy1FREJ4TEdHSjl6dGtkeEFVc1BSejBmMzFpNk04b0YybW5mVGN3SFhJUjV6dkdvdl93VDc5YzRYT1Bk?oc=5",
-      "published_at": "2026-12-18 19:09"
+      "takeaway": "胖东来延迟关店或为优化门店网络，区域零售龙头调整策略，关注其供应链与体验式零售模式。",
+      "source": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xak1nUE5GeU1ZYnNKOEdSd3N6YnpLRXVjeFhTekhncXI0VTNLRnJSci1BRUJHa2JTa1pQa0tTRDMxRy1ZRDNQQWc0S0lJSm1aeTRV?oc=5",
+      "published_at": "2026-12-20 09:18"
     },
     {
-      "id": "NEWS-16",
-      "title": "蔚来老板娘卖女装和奢侈品抢生意，这个“Zara贵替”火到让挑剔中产排队试衣服？",
-      "sector": "服饰鞋履 / 户外运动",
+      "id": "NEWS-21",
+      "title": "胖东来：下架系评估价格存在问题，产品质量没有问题",
+      "sector": "商贸零售 / 电商渠道",
       "summary": "",
-      "takeaway": "蔚来老板娘女装品牌成Zara贵替，中产消费分层下高性价比轻奢定位受追捧。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ERFA1YUlJay13b0FEaUV3SzVOMXFWOTBXVE1aM01uenZZWENObnZSLUM5eUZRSmxiN19wMU9RdVdZT05yRWd6T2JNbXZxYWcy?oc=5",
-      "published_at": "2026-12-18 18:49"
-    },
-    {
-      "id": "NEWS-17",
-      "title": "走访一线商场，我发现了三大消费趋势",
-      "sector": "综合消费",
-      "summary": "",
-      "takeaway": "一线商场三大消费趋势显现，体验式、性价比与情绪消费成线下流量关键。",
-      "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SZXZ4b0NoMGZERkJHdW00SnFwWlM0TXNkbEJIQUQzVUNKZGNCbFJHZWVLaXJLVndHWFFQWXB0YnBjNkg0elNQakVrdW51UQ?oc=5",
-      "published_at": "2026-12-18 18:21"
-    },
-    {
-      "id": "NEWS-18",
-      "title": "东南亚内卷、中东起量、非洲待垦，出海企业的2027年重仓方向在哪？｜超级会氪厅嘉宾金句",
-      "sector": "综合消费",
-      "summary": "",
-      "takeaway": "出海企业2027年重仓东南亚内卷、中东起量、非洲待垦，区域选择决定增长斜率。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93YlpBWWluRjVUM0ZGYklXMnRYOUNwak05WWhOZVkzMklFZjdSSjZHS2Y1UVNfcmk4UkxmTVJlUlQ1MVlDcjZ3NVpxYjFrT1QzcVFj?oc=5",
-      "published_at": "2026-12-18 18:07"
-    },
-    {
-      "id": "NEWS-19",
-      "title": "从欧美主战场到新兴市场多线作战，2027年出海企业掘金风向标｜超级会氪厅活动回顾",
-      "sector": "综合消费",
-      "summary": "",
-      "takeaway": "出海从欧美主战场转向新兴市场多线作战，本地化运营与渠道建设成胜负手。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yVEswM0VHQ2hxdU5ucDJYWlpkRkJ5eWw2c0VBWmZ0dG00RS1Ic3pZaWZqX2hnZ1h6cTBxdXNoWFZsQUhjOGtHX2pOWGZkU092MEJF?oc=5",
-      "published_at": "2026-12-18 18:07"
+      "takeaway": "胖东来下架系价格评估问题，产品质量无虞，反映其严格品控与透明化管理，维护品牌信誉。",
+      "source": "观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lVnVBbFR5M1ptdHEzRzlIRlFmV0N6akhIbWlubk91aHBtMnpSd3Y3RTNfb1RudzZKcjhydWZEVnVzSTNDeEstNUlCa3hmTzJQRHpJMDdTV1d1ekRvcDlmMV9BZG1JUQ?oc=5",
+      "published_at": "2026-12-20 09:08"
     },
     {
       "id": "NEWS-23",
-      "title": "门店在前、工厂在后，袁记云饺的“供应链故事”有吸引力吗？",
-      "sector": "餐饮茶饮",
-      "summary": "",
-      "takeaway": "袁记云饺门店在前工厂在后，供应链故事支撑IPO突围，餐饮资本化路径依赖后端能力。",
-      "source": "36氪出海",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yaTQ0RkMxR0JBcHNrS2pMQjFUU1YycTlPZVVheURzZk1hMUJWVDlISnlGd1hVb0hacXZGbGM4b2RHWXJBWWc?oc=5",
-      "published_at": "2026-12-18 17:27"
-    },
-    {
-      "id": "NEWS-24",
-      "title": "星星人上春晚，泡泡玛特能反弹了吗？",
-      "sector": "潮玩IP / 宠物新消费",
-      "summary": "",
-      "takeaway": "星星人上春晚或为泡泡玛特带来短期IP催化，但YTD跌27%反映潮玩估值仍待修复。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1odmhIUFVTRDlVRXF5VU1OM0hPdmN4TnRRZlAtZGR2QndnMVFVRXRqbWxmSzlxS1VmY19qZWs0dGl0aVBjTk9WRldaUURCZ3gx?oc=5",
-      "published_at": "2026-12-18 17:24"
-    },
-    {
-      "id": "NEWS-27",
-      "title": "德国热卖、张雪机车联名：拆解LIVALL、FOXWEAR、EJEAS等中国智能头盔的出海生意",
+      "title": "002269，出手自救！股价首次跌破1元",
       "sector": "综合消费",
+      "summary": "“美特斯邦威——不走寻常路”的广告词，曾经风靡一时，该品牌也一度成为年轻群体的热门选择。如今，这家公司却滑向了退市边缘。",
+      "takeaway": "美邦服饰股价跌破1元，退市风险加剧，传统休闲服品牌转型失败，行业出清持续。",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-20/doc-inketuvx8309914.shtml",
+      "published_at": "2026-12-20 08:59"
+    },
+    {
+      "id": "NEWS-26",
+      "title": "古井贡古20强力反弹 五粮液两大单品齐升茅台系价稳 青花郎、洋河梦之蓝M6+连续重跌 白酒总价小幅回升",
+      "sector": "食品饮料",
+      "summary": "新浪财经“酒价内参”过去24小时收集的数据显示，12月20日中国白酒业12大单品的终端零售均价五涨五跌二平，涨跌酒品数量相当，上涨端的累计涨幅略超下跌端...",
+      "takeaway": "白酒终端价小幅回升，古井贡古20反弹、五粮液单品齐升，但青花郎、梦之蓝M6+续跌，高端酒韧性优于次高端。",
+      "source": "酒业内参",
+      "url": "https://finance.sina.com.cn/chanjing/jync/2026-12-20/doc-inketuut9781180.shtml",
+      "published_at": "2026-12-20 08:48"
+    },
+    {
+      "id": "NEWS-32",
+      "title": "胖东来再回应“卡蓓诺洗发水”问题",
+      "sector": "商贸零售 / 电商渠道",
       "summary": "",
-      "takeaway": "中国智能头盔出海德国热卖，细分硬件品牌通过联名与渠道创新打开海外市场。",
-      "source": "36氪出海",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DQThBUWsweVlyZjZyT1BOS2E5UU5SRldna2ZIM3FzbUE5OGppVzlqNE9OcDNTWFkwemJBWUNsTEJTS0UyX1E?oc=5",
-      "published_at": "2026-12-18 13:08"
+      "takeaway": "胖东来再回应洗发水问题，持续透明沟通有助维护消费者信任，区域零售龙头品控能力受关注。",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGMFVvTWFnUG9mdUxHUzlsbE83NE8zSjRaeDJMQkFmeGZ2Vl90VVRDaTZQZFF4N3cxdGdVajhzN3dqalZHUDJqdUtBdmpLdFV6M2NkZWh1ZUtwd2NkdnQ3WUpFb3lESkJSbHlzNV9FVXQwUUJENTN6elhWUlZ0SFE?oc=5",
+      "published_at": "2026-12-20 05:05"
     },
     {
       "id": "NEWS-33",
-      "title": "36氪出海·全球化公司 | “手镯一姐”刘思懿，翡翠要走向世界",
-      "sector": "综合消费",
+      "title": "赵露思入局、幸运咖换帅：茶饮巨头为什么还在死磕多品牌？",
+      "sector": "餐饮茶饮",
       "summary": "",
-      "takeaway": "所属赛道：综合消费 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UOGM4aUV3QjQ3dDI2LWR2OEh6NVVVaE9jQmNmdml1OUFuSnhMQ2U5MTFVWk5hY3hvNmFienJEaWQ2R1hmM2hzWnhuZ3BFTGhl?oc=5",
-      "published_at": "2026-12-18 10:31"
+      "takeaway": "幸运咖换帅、赵露思入局，茶饮巨头多品牌战略深化，通过明星代言与子品牌矩阵争夺细分市场。",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5MmdQSFJPZm5YZjdiS0lSdFBZV0FPSi1RcWNwRi1RdUs1d2hOaEN0WElndU1xakZSSlJHWnlwbEVZb2RYWUdERDB6MDJQbUViNXpuN0V1QW1ZZF9zeGVCSWlqVm1zOFJOaDVuWkYzUHlGbGdHQ1NvYVlvVXQzbTA?oc=5",
+      "published_at": "2026-12-20 04:21"
+    },
+    {
+      "id": "NEWS-34",
+      "title": "渠道转型、授权合作、代售赛马、合规经营，茅台“三场会议”提前释放2027年战略信号_公司新闻",
+      "sector": "食品饮料",
+      "summary": "",
+      "takeaway": "茅台三场会议释放2027年战略信号，渠道转型、授权合作、合规经营并举，龙头前瞻布局巩固护城河。",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YUjFXbjd5V3Bhc1dfbmJkZUgyQUNadVBLdFBWdEhnbGlNZ3UyNF85OFZhU1ozVWNGbjY5b2xua3JPTnlNUDJvVHlTTDF4aVhjbVdWcmhwUC1aRC1MUzhZS1dJVFQ?oc=5",
+      "published_at": "2026-12-19 23:51"
     },
     {
       "id": "NEWS-35",
-      "title": "全球基金押注“新印度” 寻找AI之外的增长机会",
-      "sector": "综合消费",
-      "summary": "多年来，全球投资者通过软件出口商、银行以及必需消费品企业布局印度增长红利。如今，另一批公司在其投资组合中愈发重要。",
-      "takeaway": "所属赛道：综合消费 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5605406.shtml",
-      "published_at": "2026-12-19 09:14"
+      "title": "泡泡玛特美国首家旗舰店开业，段永平与王宁同台剪彩-证券之星",
+      "sector": "潮玩IP / 宠物新消费",
+      "summary": "",
+      "takeaway": "泡泡玛特美国旗舰店开业，段永平与王宁同台，标志潮玩IP出海加速，海外市场成新增长极。",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRXZyakpYSGtqa3dselNKUFU0aHNuRk1fMGtxbFlZaFJGT3FyRlQ1cW05bTBjcUxBVlUyM0wwNDJKWmxTd05LclZpN1V6cHBVM2pkaUVCUVB3dU1CMGc?oc=5",
+      "published_at": "2026-12-19 23:41"
     },
     {
-      "id": "NEWS-37",
-      "title": "消费电子板块16只超跌股业绩有望持续高增长",
-      "sector": "消费电子 / 智能硬件",
+      "id": "NEWS-36",
+      "title": "贵州茅台：2027年全面推进渠道转型",
+      "sector": "食品饮料",
       "summary": "",
-      "takeaway": "所属赛道：消费电子 / 智能硬件 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pNC12cGJEdXl2Wk5lMExsRkxuVTA0WUFPV1hFQmtKQ0lVV0hLQnNfNEhadDNTNVJuTlM0VDl1ZlFoa0lXN1ptdndUX1N6d1gt?oc=5",
-      "published_at": "2026-12-19 08:54"
+      "takeaway": "茅台2027年全面推进渠道转型，直营与数字化升级有望提升控价能力与利润率，关注改革落地。",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mX3ItcEpuZC1TNkdxVGFnTldSNGRySFE4TjAzcXBEYzNucHlIR0ZvM3k2YjJkX2F1a2tFU21nNkNpbFNNR0w5VjAtYXBEMXFkdTE4OVVrX09FcktCcVRKZmZR?oc=5",
+      "published_at": "2026-12-19 22:34"
     },
     {
       "id": "NEWS-38",
-      "title": "全世界的聪明钱，突然追捧“茅台们”",
-      "sector": "食品饮料",
+      "title": "东莞潮玩再度牵手央视总台春晚，将推出近40款羊年春晚潮玩",
+      "sector": "潮玩IP / 宠物新消费",
       "summary": "",
-      "takeaway": "所属赛道：食品饮料 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYnFZN2hlX1Y5TXB2YWMxemtTdEZTdVE0RDEyc2JuM2VmZDFYXzk2QmRFdHN5dDRkQVdiTjBNOXZILURUX2VRaGs2TVBReWVpVUZVNUdSMjZSb1luSXNQYnZucnVSN0pkRVJ5TjM1bUl4RHhDaWpjYkJ5YTB5NkxUSVREMmcxeVYwV25WMg?oc=5",
-      "published_at": "2026-12-19 08:51"
+      "takeaway": "东莞潮玩再牵手央视春晚，推出近40款羊年潮玩，潮玩IP与传统文化结合，春节档销售可期。",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zMk9kVTBjbXNld1JpLUFuRTdPVVBhdE95X3RvNzRZeGdmSEwxcGFXRGE1X1h4aW9OMXlHR1A4SXhxNmh5U3hncVREbF9oUFVzLUpxQ0ZyWkRFMFdreFVHUw?oc=5",
+      "published_at": "2026-12-19 22:06"
     },
     {
       "id": "NEWS-39",
-      "title": "习酒君品、洋河梦之蓝M6+重挫 青花郎大幅回调 五粮液普五八代逆市续涨 白酒大单品总价创3天新低",
+      "title": "赖茅酒（臻信）新品正式登陆i茅台",
       "sector": "食品饮料",
-      "summary": "新浪财经“酒价内参”过去24小时收集的数据显示，12月19日中国白酒业12大单品的终端零售均价三涨七跌二平，下跌酒品显著居多，累计跌幅远超上涨端...",
-      "takeaway": "所属赛道：食品饮料 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
-      "source": "酒业内参",
-      "url": "https://finance.sina.com.cn/chanjing/jync/2026-12-19/doc-inkermpw0337979.shtml",
-      "published_at": "2026-12-19 08:47"
+      "summary": "",
+      "takeaway": "赖茅新品登陆i茅台，茅台系列酒渠道拓展，i茅台平台持续赋能，关注系列酒放量对业绩贡献。",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92TGphdXVhdm1wT3hWLUtFMDVjOXFob05nRG5uNlViWHBYRFFKQnpLNl9Ra0JXNGVfeUJ0a1Aybkl2MUdvYzBXNXgxSUhJeXFHS192dUg3MmN0VkhZZ3NQTA?oc=5",
+      "published_at": "2026-12-19 22:02"
+    },
+    {
+      "id": "NEWS-40",
+      "title": "2026年广西促消费提质扩容嘉年华在南宁举办",
+      "sector": "综合消费",
+      "summary": "",
+      "takeaway": "所属赛道：综合消费 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YRmxTNFd2MnhacnlhVjdNdlV4emxnT2JRTTB0SktNd3Rjd0duTDZ6d0lzOXBudWhNaW01d3AwSjFIVmdVTjhYMjJGa0NlOVBlWVQ5U2NGX2ZlVHBTYThQQnI4U1VyVHBGYTg2aHVRdkdWQQ?oc=5",
+      "published_at": "2026-12-19 21:54"
+    },
+    {
+      "id": "NEWS-42",
+      "title": "泡泡玛特美国首家旗舰店开业，段永平与王宁一起剪彩-证券之星",
+      "sector": "潮玩IP / 宠物新消费",
+      "summary": "",
+      "takeaway": "所属赛道：潮玩IP / 宠物新消费 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRVl3a2pQNXBYMU9HOGxFa3RfbVZsbzBRTEdnSWlhSmdhNFlGUmJMNHJPUTRfbnQ1MU10VWI5YVc4MjIyR0RkTmIzQ1ZkT2swQ1dVZ1E1TFZMUzIxMkE?oc=5",
+      "published_at": "2026-12-19 21:10"
+    },
+    {
+      "id": "NEWS-44",
+      "title": "胖东来再回应“卡蓓诺洗发水风波”：该品牌系日本企业研发生产，中国企业运营销售，前期调查品牌和质量都无问题，下架是评估价格存在问题",
+      "sector": "商贸零售 / 电商渠道",
+      "summary": "",
+      "takeaway": "所属赛道：商贸零售 / 电商渠道 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aZVZRS0JZTUI2cFhxT05BUUhyV005QzNpLTFFdTRkZWJBcFVoVERzd2pjU0tscU9Qc3RQNE9qUUxXSVNCZHpoMmRjdTRfNW9hbzhscGltZDI2RnNaS3dlSw?oc=5",
+      "published_at": "2026-12-19 20:26"
     },
     {
       "id": "NEWS-46",
-      "title": "12月19日热门中概股涨跌不一，小鹏汽车涨6%",
+      "title": "胖东来再发说明解释卡蓓诺洗发水下架主要原因丨消费最热点",
       "sector": "商贸零售 / 电商渠道",
-      "summary": "12月19日热门中概股涨跌不一，纳斯达克中国金龙指数（HXC）收涨0.61%。 上涨个股（按市值从高到低）：阿里巴巴涨0.07%、拼多多涨1.41%、网易涨0.98%、中华电信涨0.56%...",
+      "summary": "",
       "takeaway": "所属赛道：商贸零售 / 电商渠道 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfft0963816.shtml",
-      "published_at": "2026-12-19 06:36"
+      "source": "新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EdVBOZmR1eEc4eGIzRTJOOWNkTUxQd2Rha1k1S3BYVTZ6b2pvZ19fekF3cjJGTXMxeGxpa3ZRWkx3QVRWUlI5RlRpdWw2ZXpzanpMTHFneDMxYTlwLTRzSzZMbE4?oc=5",
+      "published_at": "2026-12-19 20:21"
+    },
+    {
+      "id": "NEWS-48",
+      "title": "耐克大中华区营收“十连跌”，“清退线上经销商”进入倒计时",
+      "sector": "服饰鞋履 / 户外运动",
+      "summary": "来源：蓝鲸新闻 蓝鲸新闻12月19日讯（记者 汤诗韵）耐克仍在转型阵痛期内。北京时间12月18日，运动巨头耐克发布2027财年第二财季业绩。",
+      "takeaway": "所属赛道：服饰鞋履 / 户外运动 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-19/doc-inketqqe9243530.shtml",
+      "published_at": "2026-12-19 20:11"
+    },
+    {
+      "id": "NEWS-49",
+      "title": "《恋与深空》Twinkle潮玩 | 香香牛奶",
+      "sector": "潮玩IP / 宠物新消费",
+      "summary": "",
+      "takeaway": "所属赛道：潮玩IP / 宠物新消费 · 建议关注其对产业链上下游及渠道竞争格局的边际影响。",
+      "source": "17173",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pRkV1cnRlTmJrcDBtZGg3RExOWFg0WlRRUmlWZ1hmaGwzTVBtSWlDUEVVZHRVVHVseTcyNzFsTkRnY3g2R2c1VUxJcTB2UGtxUGdUVVAyUE0ydlh3dkVNQlJnbjRXZw?oc=5",
+      "published_at": "2026-12-19 20:10"
     }
   ]
 }
