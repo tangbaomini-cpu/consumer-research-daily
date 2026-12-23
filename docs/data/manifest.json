@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-22 09:52:37 CST",
-  "latest_date": "2026-12-22",
-  "total_issues": 7,
-  "total_cost_cny": 0.1182,
+  "updated_at": "2026-12-23 09:51:55 CST",
+  "latest_date": "2026-12-23",
+  "total_issues": 8,
+  "total_cost_cny": 0.1355,
   "avg_daily_cost_cny": 0.0169,
   "reports": [
+    {
+      "date": "2026-12-23",
+      "date_cn": "2026年12月23日",
+      "weekday": "周三",
+      "issue_code": "CR-2026W52-1223",
+      "is_weekend_rollup": false,
+      "period_tag": "周三晨报 · 过去24小时",
+      "headline": "港股消费领涨，一级市场聚焦零食与个护，政策催化以旧换新",
+      "deal_count": 5,
+      "news_count": 18,
+      "cost_cny": 0.0173,
+      "total_tokens": 4151,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-23.json"
+    },
     {
       "date": "2026-12-22",
       "date_cn": "2026年12月22日",
