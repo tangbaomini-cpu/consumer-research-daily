@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-23 09:51:55 CST",
-  "latest_date": "2026-12-23",
-  "total_issues": 8,
-  "total_cost_cny": 0.1355,
-  "avg_daily_cost_cny": 0.0169,
+  "updated_at": "2026-12-24 09:52:38 CST",
+  "latest_date": "2026-12-24",
+  "total_issues": 9,
+  "total_cost_cny": 0.1551,
+  "avg_daily_cost_cny": 0.0172,
   "reports": [
+    {
+      "date": "2026-12-24",
+      "date_cn": "2026年12月24日",
+      "weekday": "周四",
+      "issue_code": "CR-2026W52-1224",
+      "is_weekend_rollup": false,
+      "period_tag": "周四晨报 · 过去24小时",
+      "headline": "消费板块分化延续，一级市场并购整合与美妆原料出海活跃",
+      "deal_count": 4,
+      "news_count": 18,
+      "cost_cny": 0.0196,
+      "total_tokens": 4417,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-24.json"
+    },
     {
       "date": "2026-12-23",
       "date_cn": "2026年12月23日",
