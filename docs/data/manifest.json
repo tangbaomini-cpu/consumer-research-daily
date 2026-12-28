@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-27 09:46:38 CST",
-  "latest_date": "2026-12-27",
-  "total_issues": 12,
-  "total_cost_cny": 0.2085,
-  "avg_daily_cost_cny": 0.0174,
+  "updated_at": "2026-12-28 09:56:37 CST",
+  "latest_date": "2026-12-28",
+  "total_issues": 13,
+  "total_cost_cny": 0.2269,
+  "avg_daily_cost_cny": 0.0175,
   "reports": [
+    {
+      "date": "2026-12-28",
+      "date_cn": "2026年12月28日",
+      "weekday": "周一",
+      "issue_code": "CR-2026W53-1228",
+      "is_weekend_rollup": true,
+      "period_tag": "周一特别版 · 周五及周末汇总",
+      "headline": "消费板块防御性凸显，一级市场聚焦宠物AI与智能硬件",
+      "deal_count": 6,
+      "news_count": 18,
+      "cost_cny": 0.0184,
+      "total_tokens": 4364,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-28.json"
+    },
     {
       "date": "2026-12-27",
       "date_cn": "2026年12月27日",
