@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-28 09:56:37 CST",
-  "latest_date": "2026-12-28",
-  "total_issues": 13,
-  "total_cost_cny": 0.2269,
+  "updated_at": "2026-12-29 11:02:47 CST",
+  "latest_date": "2026-12-29",
+  "total_issues": 14,
+  "total_cost_cny": 0.2448,
   "avg_daily_cost_cny": 0.0175,
   "reports": [
+    {
+      "date": "2026-12-29",
+      "date_cn": "2026年12月29日",
+      "weekday": "周二",
+      "issue_code": "CR-2026W53-1229",
+      "is_weekend_rollup": false,
+      "period_tag": "周二晨报 · 过去24小时",
+      "headline": "消费板块温和反弹，一级市场咖啡并购活跃，出海主线强化",
+      "deal_count": 4,
+      "news_count": 18,
+      "cost_cny": 0.0179,
+      "total_tokens": 4077,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-29.json"
+    },
     {
       "date": "2026-12-28",
       "date_cn": "2026年12月28日",
