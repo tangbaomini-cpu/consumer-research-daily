@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-29 11:02:47 CST",
-  "latest_date": "2026-12-29",
-  "total_issues": 14,
-  "total_cost_cny": 0.2448,
-  "avg_daily_cost_cny": 0.0175,
+  "updated_at": "2026-12-30 09:51:40 CST",
+  "latest_date": "2026-12-30",
+  "total_issues": 15,
+  "total_cost_cny": 0.2634,
+  "avg_daily_cost_cny": 0.0176,
   "reports": [
+    {
+      "date": "2026-12-30",
+      "date_cn": "2026年12月30日",
+      "weekday": "周三",
+      "issue_code": "CR-2026W53-1230",
+      "is_weekend_rollup": false,
+      "period_tag": "周三晨报 · 过去24小时",
+      "headline": "消费板块防御性回暖，一级市场咖啡整合与出海教育受关注",
+      "deal_count": 7,
+      "news_count": 18,
+      "cost_cny": 0.0186,
+      "total_tokens": 4416,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-30.json"
+    },
     {
       "date": "2026-12-29",
       "date_cn": "2026年12月29日",
