@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-30 09:51:40 CST",
-  "latest_date": "2026-12-30",
-  "total_issues": 15,
-  "total_cost_cny": 0.2634,
+  "updated_at": "2026-12-31 09:50:19 CST",
+  "latest_date": "2026-12-31",
+  "total_issues": 16,
+  "total_cost_cny": 0.2821,
   "avg_daily_cost_cny": 0.0176,
   "reports": [
+    {
+      "date": "2026-12-31",
+      "date_cn": "2026年12月31日",
+      "weekday": "周四",
+      "issue_code": "CR-2026W53-1231",
+      "is_weekend_rollup": false,
+      "period_tag": "周四晨报 · 过去24小时",
+      "headline": "消费板块结构性回暖，一级市场咖啡整合与智能硬件受关注",
+      "deal_count": 5,
+      "news_count": 18,
+      "cost_cny": 0.0187,
+      "total_tokens": 4179,
+      "model": "deepseek-chat",
+      "file": "data/2026-12-31.json"
+    },
     {
       "date": "2026-12-30",
       "date_cn": "2026年12月30日",
